@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- SplitLayout.qdoc -->
+  <meta name="description" content="A resizable split layout.">
+  <title>SplitLayout QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>SplitLayout</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">SplitLayout QML Type</h1>
+<!-- $$$SplitLayout-brief -->
+<p>A resizable split layout. <a href="#details">More...</a></p>
+<!-- @@@SplitLayout -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-splitlayout-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-splitlayout.html#handle-prop" translate="no">handle</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-splitlayout.html#orientation-prop" translate="no">orientation</a></b> : enumeration</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-splitlayout.html#addItem-method" translate="no">addItem</a></b>(<i>item</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-splitlayout.html#removeItem-method" translate="no">removeItem</a></b>(<i>item</i>)</li>
+</ul>
+<!-- $$$SplitLayout-description -->
+<h2 id="details">Detailed Description</h2>
+<p>SplitLayout arranges child items in a horizontal or vertical layout with a resizable handle between them. Users can drag the handle to adjust the space分配 between adjacent items.</p>
+<!-- @@@SplitLayout -->
+<h2>Property Documentation</h2>
+<!-- $$$handle -->
+<h3 class="fn qml-member qml-property" translate="no" id="handle-prop"><span class="name">handle</span> : <span class="type">Item</span></h3>
+<p>The custom handle item used for resizing. This item appears between the split panes and can be dragged to resize them.</p>
+<!-- @@@handle -->
+<!-- $$$orientation -->
+<h3 class="fn qml-member qml-property" translate="no" id="orientation-prop"><span class="name">orientation</span> : <span class="type">enumeration</span></h3>
+<p>The orientation of the split layout. Defaults to <code translate="no">Qt.Horizontal</code>. Set to <code translate="no">Qt.Vertical</code> for a vertical split.</p>
+<!-- @@@orientation -->
+<h2>Method Documentation</h2>
+<!-- $$$addItem[overload1]$$$addItem -->
+<h3 class="fn qml-member qml-method" translate="no" id="addItem-method"><span class="type">void</span> <span class="name">addItem</span>(<i>item</i>)</h3>
+<p>Adds an item to the split layout. The item becomes a resizable pane within the layout.</p>
+<p><b>See also </b><a href="qml-fluentui-controls-splitlayout.html#removeItem-method" translate="no">removeItem</a>.</p>
+<!-- @@@addItem -->
+<!-- $$$removeItem[overload1]$$$removeItem -->
+<h3 class="fn qml-member qml-method" translate="no" id="removeItem-method"><span class="type">void</span> <span class="name">removeItem</span>(<i>item</i>)</h3>
+<p>Removes an item from the split layout.</p>
+<p><b>See also </b><a href="qml-fluentui-controls-splitlayout.html#addItem-method" translate="no">addItem</a>.</p>
+<!-- @@@removeItem -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- AutoSuggestBox.qdoc -->
+  <meta name="description" content="A text input field with auto-completion suggestions.">
+  <title>AutoSuggestBox QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>AutoSuggestBox</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">AutoSuggestBox QML Type</h1>
+<!-- $$$AutoSuggestBox-brief -->
+<p>A text input field with auto-completion suggestions. <a href="#details">More...</a></p>
+<!-- @@@AutoSuggestBox -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-autosuggestbox-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-autosuggestbox.html#filter-prop" translate="no">filter</a></b> : function</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-autosuggestbox.html#items-prop" translate="no">items</a></b> : list</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-autosuggestbox.html#maximumCount-prop" translate="no">maximumCount</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-autosuggestbox.html#noResultsMessage-prop" translate="no">noResultsMessage</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-autosuggestbox.html#placeholderText-prop" translate="no">placeholderText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-autosuggestbox.html#text-prop" translate="no">text</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-autosuggestbox.html#textRole-prop" translate="no">textRole</a></b> : var</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-autosuggestbox.html#tap-signal" translate="no">tap</a></b>(var <i>data</i>)</li>
+</ul>
+<!-- $$$AutoSuggestBox-description -->
+<h2 id="details">Detailed Description</h2>
+<p>AutoSuggestBox displays a filtered list of suggestions as the user types. The suggestion list can be customized with a filter function, a maximum number of visible items, and a fallback message when no results match.</p>
+<!-- @@@AutoSuggestBox -->
+<h2>Property Documentation</h2>
+<!-- $$$filter -->
+<h3 class="fn qml-member qml-property" translate="no" id="filter-prop"><span class="name">filter</span> : <span class="type">function</span></h3>
+<p>A custom filter function that determines which items match the current input. The function receives each item and the current text, and should return <code translate="no">true</code> if the item should appear as a suggestion.</p>
+<!-- @@@filter -->
+<!-- $$$items -->
+<h3 class="fn qml-member qml-property" translate="no" id="items-prop"><span class="name">items</span> : <span class="type">list</span></h3>
+<p>The full list of candidate items used for auto-completion.</p>
+<!-- @@@items -->
+<!-- $$$maximumCount -->
+<h3 class="fn qml-member qml-property" translate="no" id="maximumCount-prop"><span class="name">maximumCount</span> : <span class="type">int</span></h3>
+<p>The maximum number of suggestions shown at once. Defaults to <code translate="no">8</code>.</p>
+<!-- @@@maximumCount -->
+<!-- $$$noResultsMessage -->
+<h3 class="fn qml-member qml-property" translate="no" id="noResultsMessage-prop"><span class="name">noResultsMessage</span> : <span class="type">string</span></h3>
+<p>The message displayed when no suggestions match the current input.</p>
+<!-- @@@noResultsMessage -->
+<!-- $$$placeholderText -->
+<h3 class="fn qml-member qml-property" translate="no" id="placeholderText-prop"><span class="name">placeholderText</span> : <span class="type">string</span></h3>
+<p>The placeholder text shown when the input is empty.</p>
+<!-- @@@placeholderText -->
+<!-- $$$text -->
+<h3 class="fn qml-member qml-property" translate="no" id="text-prop"><span class="name">text</span> : <span class="type">string</span></h3>
+<p>The current text in the input field.</p>
+<!-- @@@text -->
+<!-- $$$textRole -->
+<h3 class="fn qml-member qml-property" translate="no" id="textRole-prop"><span class="name">textRole</span> : <span class="type">var</span></h3>
+<p>The role or property name used to extract display text from each item.</p>
+<!-- @@@textRole -->
+<h2>Signal Documentation</h2>
+<!-- $$$tap[overload1]$$$tapvar -->
+<h3 class="fn qml-member qml-method" translate="no" id="tap-signal"><span class="type">void</span> <span class="name">tap</span>(<span class="type">var</span> <i>data</i>)</h3>
+<p>Emitted when the user selects a suggestion. The <i translate="no">data</i> parameter carries the selected item data.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTap</code>.</p>
+</div><!-- @@@tap -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- ScrollBar.qdoc -->
+  <meta name="description" content="A styled scroll bar with Fluent Design.">
+  <title>ScrollBar QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-qmlmodule.html" translate="no">FluentUI</a></li>
+<li>ScrollBar</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">ScrollBar QML Type</h1>
+<!-- $$$ScrollBar-brief -->
+<p>A styled scroll bar with Fluent Design. <a href="#details">More...</a></p>
+<!-- @@@ScrollBar -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-scrollbar-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-scrollbar.html#active-prop" translate="no">active</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-scrollbar.html#horizontal-prop" translate="no">horizontal</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-scrollbar.html#interactive-prop" translate="no">interactive</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-scrollbar.html#minimumSize-prop" translate="no">minimumSize</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-scrollbar.html#orientation-prop" translate="no">orientation</a></b> : enumeration</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-scrollbar.html#policy-prop" translate="no">policy</a></b> : enumeration</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-scrollbar.html#position-prop" translate="no">position</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-scrollbar.html#pressed-prop" translate="no">pressed</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-scrollbar.html#snapMode-prop" translate="no">snapMode</a></b> : enumeration</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-scrollbar.html#vertical-prop" translate="no">vertical</a></b> : bool</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-scrollbar.html#moved-signal" translate="no">moved</a></b>()</li>
+</ul>
+<!-- $$$ScrollBar-description -->
+<h2 id="details">Detailed Description</h2>
+<p>ScrollBar provides a scroll bar control that can be attached to scrollable views to indicate the current scroll position and allow the user to change it. It supports both horizontal and vertical orientations.</p>
+<!-- @@@ScrollBar -->
+<h2>Property Documentation</h2>
+<!-- $$$active -->
+<h3 class="fn qml-member qml-property" translate="no" id="active-prop"><span class="name">active</span> : <span class="type">bool</span></h3>
+<p>Whether the scroll bar is active (visible and usable). The scroll bar typically becomes active when the user starts scrolling.</p>
+<!-- @@@active -->
+<!-- $$$horizontal -->
+<h3 class="fn qml-member qml-property" translate="no" id="horizontal-prop"><span class="name">horizontal</span> : <span class="type">bool</span></h3>
+<p>Whether the scroll bar has horizontal orientation. This is a convenience accessor for the orientation property.</p>
+<!-- @@@horizontal -->
+<!-- $$$interactive -->
+<h3 class="fn qml-member qml-property" translate="no" id="interactive-prop"><span class="name">interactive</span> : <span class="type">bool</span></h3>
+<p>Whether the scroll bar responds to user interactions such as pressing, dragging, and clicking.</p>
+<!-- @@@interactive -->
+<!-- $$$minimumSize -->
+<h3 class="fn qml-member qml-property" translate="no" id="minimumSize-prop"><span class="name">minimumSize</span> : <span class="type">real</span></h3>
+<p>The minimum size of the scroll bar handle, expressed as a fraction of the total scroll bar length (0.0 to 1.0).</p>
+<!-- @@@minimumSize -->
+<!-- $$$orientation -->
+<h3 class="fn qml-member qml-property" translate="no" id="orientation-prop"><span class="name">orientation</span> : <span class="type">enumeration</span></h3>
+<p>The orientation of the scroll bar. Can be <code translate="no">Qt.Horizontal</code> or <code translate="no">Qt.Vertical</code>.</p>
+<!-- @@@orientation -->
+<!-- $$$policy -->
+<h3 class="fn qml-member qml-property" translate="no" id="policy-prop"><span class="name">policy</span> : <span class="type">enumeration</span></h3>
+<p>The policy controlling when the scroll bar is visible. Values include <code translate="no">ScrollBar.AsNeeded</code>, <code translate="no">ScrollBar.AlwaysOn</code>, and <code translate="no">ScrollBar.AlwaysOff</code>.</p>
+<!-- @@@policy -->
+<!-- $$$position -->
+<h3 class="fn qml-member qml-property" translate="no" id="position-prop"><span class="name">position</span> : <span class="type">real</span></h3>
+<p>The current position of the scroll bar handle, expressed as a value between <code translate="no">0.0</code> and <code translate="no">1.0</code> minus <a href="qml-fluentui-scrollbar.html#minimumSize-prop" translate="no">minimumSize</a>.</p>
+<!-- @@@position -->
+<!-- $$$pressed -->
+<h3 class="fn qml-member qml-property" translate="no" id="pressed-prop"><span class="name">pressed</span> : <span class="type">bool</span></h3>
+<p>Whether the scroll bar handle is currently being pressed by the user.</p>
+<!-- @@@pressed -->
+<!-- $$$snapMode -->
+<h3 class="fn qml-member qml-property" translate="no" id="snapMode-prop"><span class="name">snapMode</span> : <span class="type">enumeration</span></h3>
+<p>Controls the snapping behavior of the scroll bar handle. Values include <code translate="no">ScrollBar.NoSnap</code> and <code translate="no">ScrollBar.SnapOnRelease</code>.</p>
+<!-- @@@snapMode -->
+<!-- $$$vertical -->
+<h3 class="fn qml-member qml-property" translate="no" id="vertical-prop"><span class="name">vertical</span> : <span class="type">bool</span></h3>
+<p>Whether the scroll bar has vertical orientation. This is a convenience accessor for the orientation property.</p>
+<!-- @@@vertical -->
+<h2>Signal Documentation</h2>
+<!-- $$$moved[overload1]$$$moved -->
+<h3 class="fn qml-member qml-method" translate="no" id="moved-signal"><span class="name">moved</span>()</h3>
+<p>Emitted when the scroll bar position changes as a result of user interaction.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onMoved</code>.</p>
+</div><!-- @@@moved -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

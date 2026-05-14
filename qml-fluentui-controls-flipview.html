@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- FlipView.qdoc -->
+  <meta name="description" content="A flip-style items control that displays one item at a time.">
+  <title>FlipView QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>FlipView</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">FlipView QML Type</h1>
+<!-- $$$FlipView-brief -->
+<p>A flip-style items control that displays one item at a time. <a href="#details">More...</a></p>
+<!-- @@@FlipView -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-flipview-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-flipview.html#count-prop" translate="no">count</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-flipview.html#currentIndex-prop" translate="no">currentIndex</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-flipview.html#currentItem-prop" translate="no">currentItem</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-flipview.html#delegate-prop" translate="no">delegate</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-flipview.html#items-prop" translate="no">items</a></b> : list&lt;Item&gt;</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-flipview.html#model-prop" translate="no">model</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-flipview.html#navigationButtonsVisible-prop" translate="no">navigationButtonsVisible</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-flipview.html#orientation-prop" translate="no">orientation</a></b> : enumeration</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-flipview.html#useTouchAnimationsForAllNavigation-prop" translate="no">useTouchAnimationsForAllNavigation</a></b> : bool</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-flipview.html#selectionChanged-signal" translate="no">selectionChanged</a></b>()</li>
+</ul>
+<!-- $$$FlipView-description -->
+<h2 id="details">Detailed Description</h2>
+<p>FlipView is a data-driven control that displays one item at a time and enables &quot;flip&quot; behavior for traversing its collection of items. It supports both direct children and model-delegate binding.</p>
+<pre class="qml" translate="no">
+ <span class="comment">// Direct children mode</span>
+ <span class="type"><a href="qml-fluentui-controls-flipview.html" translate="no">FlipView</a></span> {
+     <span class="name">width</span>: <span class="number">480</span>
+     <span class="name">height</span>: <span class="number">300</span>
+     <span class="type">Image</span> { <span class="name">source</span>: <span class="string">&quot;banner_1.webp&quot;</span> }
+     <span class="type">Image</span> { <span class="name">source</span>: <span class="string">&quot;banner_2.webp&quot;</span> }
+ }
+</pre>
+<pre class="qml" translate="no">
+ <span class="comment">// Model-delegate mode</span>
+ <span class="type"><a href="qml-fluentui-controls-flipview.html" translate="no">FlipView</a></span> {
+     <span class="name">width</span>: <span class="number">480</span>
+     <span class="name">height</span>: <span class="number">300</span>
+     <span class="name">model</span>: <span class="name">myListModel</span>
+     <span class="name">delegate</span>: <span class="type">Image</span> { <span class="name">source</span>: <span class="name">model</span>.<span class="name">url</span> }
+ }
+</pre>
+<!-- @@@FlipView -->
+<h2>Property Documentation</h2>
+<!-- $$$count -->
+<h3 class="fn qml-member qml-property" translate="no" id="count-prop"><span class="name">count</span> : <span class="type">int</span></h3>
+<p>The number of items in the <a href="qml-fluentui-controls-flipview.html" translate="no">FlipView</a>. Read-only.</p>
+<!-- @@@count -->
+<!-- $$$currentIndex -->
+<h3 class="fn qml-member qml-property" translate="no" id="currentIndex-prop"><span class="name">currentIndex</span> : <span class="type">int</span></h3>
+<p>The index of the currently visible item. Corresponds to WinUI SelectedIndex.</p>
+<!-- @@@currentIndex -->
+<!-- $$$currentItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="currentItem-prop"><span class="name">currentItem</span> : <span class="type">Item</span></h3>
+<p>The currently visible Item instance. Read-only. Corresponds to WinUI SelectedItem.</p>
+<!-- @@@currentItem -->
+<!-- $$$delegate -->
+<h3 class="fn qml-member qml-property" translate="no" id="delegate-prop"><span class="name">delegate</span> : <span class="type">Component</span></h3>
+<p>The delegate component used to render each item when <a href="qml-fluentui-controls-flipview.html#model-prop" translate="no">model</a> is set.</p>
+<!-- @@@delegate -->
+<!-- $$$items -->
+<h3 class="fn qml-member qml-property" translate="no" id="items-prop"><span class="name">items</span> : <span class="type">list</span>&lt;<span class="type">Item</span>&gt;</h3>
+<p>The default property. Holds the list of child items that serve as pages. Use this when declaring pages directly in QML.</p>
+<!-- @@@items -->
+<!-- $$$model -->
+<h3 class="fn qml-member qml-property" translate="no" id="model-prop"><span class="name">model</span> : <span class="type">var</span></h3>
+<p>The data model for the <a href="qml-fluentui-controls-flipview.html" translate="no">FlipView</a>. Supports ListModel, JS Array, int, or any model that can be consumed by a Repeater. When set, items are created using the <a href="qml-fluentui-controls-flipview.html#delegate-prop" translate="no">delegate</a> component.</p>
+<!-- @@@model -->
+<!-- $$$navigationButtonsVisible -->
+<h3 class="fn qml-member qml-property" translate="no" id="navigationButtonsVisible-prop"><span class="name">navigationButtonsVisible</span> : <span class="type">bool</span></h3>
+<p>Whether the previous/next navigation buttons are visible. Default is <code translate="no">true</code>.</p>
+<!-- @@@navigationButtonsVisible -->
+<!-- $$$orientation -->
+<h3 class="fn qml-member qml-property" translate="no" id="orientation-prop"><span class="name">orientation</span> : <span class="type">enumeration</span></h3>
+<p>The orientation of the flip navigation.</p>
+<ul>
+<li>Qt.Horizontal - horizontal flipping (default)</li>
+<li>Qt.Vertical - vertical flipping</li>
+</ul>
+<!-- @@@orientation -->
+<!-- $$$useTouchAnimationsForAllNavigation -->
+<h3 class="fn qml-member qml-property" translate="no" id="useTouchAnimationsForAllNavigation-prop"><span class="name">useTouchAnimationsForAllNavigation</span> : <span class="type">bool</span></h3>
+<p>Whether transition animations are used for all navigation types. When <code translate="no">true</code> (default), animations play for touch, button, and programmatic navigation. When <code translate="no">false</code>, only touch navigation uses animation.</p>
+<!-- @@@useTouchAnimationsForAllNavigation -->
+<h2>Signal Documentation</h2>
+<!-- $$$selectionChanged[overload1]$$$selectionChanged -->
+<h3 class="fn qml-member qml-method" translate="no" id="selectionChanged-signal"><span class="name">selectionChanged</span>()</h3>
+<p>Emitted when the <a href="qml-fluentui-controls-flipview.html#currentIndex-prop" translate="no">currentIndex</a> changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onSelectionChanged</code>.</p>
+</div><!-- @@@selectionChanged -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

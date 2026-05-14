@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- Frameless.qdoc -->
+  <meta name="description" content="Helper for managing native frameless windows.">
+  <title>Frameless QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-impl-qmlmodule.html" translate="no">FluentUI.impl</a></li>
+<li>Frameless</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">Frameless QML Type</h1>
+<!-- $$$Frameless-brief -->
+<p>Helper for managing native frameless windows. <a href="#details">More...</a></p>
+<!-- @@@Frameless -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.impl 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-impl-frameless-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-frameless.html#appbar-prop" translate="no">appbar</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-frameless.html#buttonMaximized-prop" translate="no">buttonMaximized</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-frameless.html#dark-prop" translate="no">dark</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-frameless.html#disabled-prop" translate="no">disabled</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-frameless.html#fixSize-prop" translate="no">fixSize</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-frameless.html#topmost-prop" translate="no">topmost</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-frameless.html#windowEffect-prop" translate="no">windowEffect</a></b> : int</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-frameless.html#onDestruction-method" translate="no">onDestruction</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-frameless.html#setHitTestVisible-method" translate="no">setHitTestVisible</a></b>(Item <i>item</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-frameless.html#showFullScreen-method" translate="no">showFullScreen</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-frameless.html#showMaximized-method" translate="no">showMaximized</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-frameless.html#showMinimized-method" translate="no">showMinimized</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-frameless.html#showNormal-method" translate="no">showNormal</a></b>()</li>
+</ul>
+<!-- $$$Frameless-description -->
+<h2 id="details">Detailed Description</h2>
+<p>The <code translate="no">Frameless</code> type provides utilities for controlling native window behavior in frameless window setups. It handles window state transitions, hit testing, and visual properties such as dark mode and window effects.</p>
+<!-- @@@Frameless -->
+<h2>Property Documentation</h2>
+<!-- $$$appbar -->
+<h3 class="fn qml-member qml-property" translate="no" id="appbar-prop"><span class="name">appbar</span> : <span class="type">Item</span></h3>
+<p>The application bar item associated with the frameless window. This item is used to define the custom title bar area.</p>
+<!-- @@@appbar -->
+<!-- $$$buttonMaximized -->
+<h3 class="fn qml-member qml-property" translate="no" id="buttonMaximized-prop"><span class="name">buttonMaximized</span> : <span class="type">Item</span></h3>
+<p>The maximize button item. This item's visibility and state can be controlled when the window enters or exits the maximized state.</p>
+<!-- @@@buttonMaximized -->
+<!-- $$$dark -->
+<h3 class="fn qml-member qml-property" translate="no" id="dark-prop"><span class="name">dark</span> : <span class="type">bool</span></h3>
+<p>Whether the window chrome should use a dark appearance.</p>
+<!-- @@@dark -->
+<!-- $$$disabled -->
+<h3 class="fn qml-member qml-property" translate="no" id="disabled-prop"><span class="name">disabled</span> : <span class="type">bool</span></h3>
+<p>Whether the frameless window management is disabled.</p>
+<!-- @@@disabled -->
+<!-- $$$fixSize -->
+<h3 class="fn qml-member qml-property" translate="no" id="fixSize-prop"><span class="name">fixSize</span> : <span class="type">bool</span></h3>
+<p>Whether the window size is fixed and cannot be resized.</p>
+<!-- @@@fixSize -->
+<!-- $$$topmost -->
+<h3 class="fn qml-member qml-property" translate="no" id="topmost-prop"><span class="name">topmost</span> : <span class="type">bool</span></h3>
+<p>Whether the window should remain on top of all other windows.</p>
+<!-- @@@topmost -->
+<!-- $$$windowEffect -->
+<h3 class="fn qml-member qml-property" translate="no" id="windowEffect-prop"><span class="name">windowEffect</span> : <span class="type">int</span></h3>
+<p>The window effect applied to the frameless window, such as acrylic or mica. The available values are platform-specific.</p>
+<!-- @@@windowEffect -->
+<h2>Method Documentation</h2>
+<!-- $$$onDestruction[overload1]$$$onDestruction -->
+<h3 class="fn qml-member qml-method" translate="no" id="onDestruction-method"><span class="type">void</span> <span class="name">onDestruction</span>()</h3>
+<p>Performs cleanup when the frameless helper is destroyed, releasing any native resources associated with the window.</p>
+<!-- @@@onDestruction -->
+<!-- $$$setHitTestVisible[overload1]$$$setHitTestVisibleItem -->
+<h3 class="fn qml-member qml-method" translate="no" id="setHitTestVisible-method"><span class="type">void</span> <span class="name">setHitTestVisible</span>(<span class="type">Item</span> <i>item</i>)</h3>
+<p>Marks the given <i translate="no">item</i> as a region where hit-testing for window dragging and resizing is enabled.</p>
+<!-- @@@setHitTestVisible -->
+<!-- $$$showFullScreen[overload1]$$$showFullScreen -->
+<h3 class="fn qml-member qml-method" translate="no" id="showFullScreen-method"><span class="type">void</span> <span class="name">showFullScreen</span>()</h3>
+<p>Switches the window to full-screen mode.</p>
+<!-- @@@showFullScreen -->
+<!-- $$$showMaximized[overload1]$$$showMaximized -->
+<h3 class="fn qml-member qml-method" translate="no" id="showMaximized-method"><span class="type">void</span> <span class="name">showMaximized</span>()</h3>
+<p>Maximizes the window.</p>
+<!-- @@@showMaximized -->
+<!-- $$$showMinimized[overload1]$$$showMinimized -->
+<h3 class="fn qml-member qml-method" translate="no" id="showMinimized-method"><span class="type">void</span> <span class="name">showMinimized</span>()</h3>
+<p>Minimizes the window.</p>
+<!-- @@@showMinimized -->
+<!-- $$$showNormal[overload1]$$$showNormal -->
+<h3 class="fn qml-member qml-method" translate="no" id="showNormal-method"><span class="type">void</span> <span class="name">showNormal</span>()</h3>
+<p>Restores the window to its normal size and state.</p>
+<!-- @@@showNormal -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- StackView.qdoc -->
+  <meta name="description" content="A styled stack view for page-based navigation.">
+  <title>StackView QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-qmlmodule.html" translate="no">FluentUI</a></li>
+<li>StackView</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">StackView QML Type</h1>
+<!-- $$$StackView-brief -->
+<p>A styled stack view for page-based navigation. <a href="#details">More...</a></p>
+<!-- @@@StackView -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-stackview-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-stackview.html#currentItem-prop" translate="no">currentItem</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-stackview.html#depth-prop" translate="no">depth</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-stackview.html#initialItem-prop" translate="no">initialItem</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-stackview.html#popEnter-prop" translate="no">popEnter</a></b> : Transition</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-stackview.html#popExit-prop" translate="no">popExit</a></b> : Transition</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-stackview.html#pushEnter-prop" translate="no">pushEnter</a></b> : Transition</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-stackview.html#pushExit-prop" translate="no">pushExit</a></b> : Transition</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-stackview.html#replaceEnter-prop" translate="no">replaceEnter</a></b> : Transition</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-stackview.html#replaceExit-prop" translate="no">replaceExit</a></b> : Transition</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-stackview.html#currentItemChanged-signal" translate="no">currentItemChanged</a></b>()</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-stackview.html#clear-method" translate="no">clear</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-stackview.html#pop-method" translate="no">pop</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-stackview.html#push-method" translate="no">push</a></b>(Item <i>item</i>, object <i>properties</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-stackview.html#replace-method" translate="no">replace</a></b>(Item <i>item</i>, object <i>properties</i>)</li>
+</ul>
+<!-- $$$StackView-description -->
+<h2 id="details">Detailed Description</h2>
+<p>StackView provides a navigation model where items are pushed onto and popped off a stack, with animated transitions. It is commonly used for drilling down into hierarchical content, with each new page sliding into view.</p>
+<!-- @@@StackView -->
+<h2>Property Documentation</h2>
+<!-- $$$currentItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="currentItem-prop"><span class="name">currentItem</span> : <span class="type">Item</span></h3>
+<p>The item currently displayed at the top of the stack.</p>
+<!-- @@@currentItem -->
+<!-- $$$depth -->
+<h3 class="fn qml-member qml-property" translate="no" id="depth-prop"><span class="name">depth</span> : <span class="type">int</span></h3>
+<p>The number of items currently in the stack.</p>
+<!-- @@@depth -->
+<!-- $$$initialItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="initialItem-prop"><span class="name">initialItem</span> : <span class="type">Item</span></h3>
+<p>The first item shown in the stack view when it is initialized.</p>
+<!-- @@@initialItem -->
+<!-- $$$popEnter -->
+<h3 class="fn qml-member qml-property" translate="no" id="popEnter-prop"><span class="name">popEnter</span> : <span class="type">Transition</span></h3>
+<p>The transition animation applied to the incoming item during a pop operation.</p>
+<!-- @@@popEnter -->
+<!-- $$$popExit -->
+<h3 class="fn qml-member qml-property" translate="no" id="popExit-prop"><span class="name">popExit</span> : <span class="type">Transition</span></h3>
+<p>The transition animation applied to the outgoing item during a pop operation.</p>
+<!-- @@@popExit -->
+<!-- $$$pushEnter -->
+<h3 class="fn qml-member qml-property" translate="no" id="pushEnter-prop"><span class="name">pushEnter</span> : <span class="type">Transition</span></h3>
+<p>The transition animation applied to the incoming item during a push operation.</p>
+<!-- @@@pushEnter -->
+<!-- $$$pushExit -->
+<h3 class="fn qml-member qml-property" translate="no" id="pushExit-prop"><span class="name">pushExit</span> : <span class="type">Transition</span></h3>
+<p>The transition animation applied to the outgoing item during a push operation.</p>
+<!-- @@@pushExit -->
+<!-- $$$replaceEnter -->
+<h3 class="fn qml-member qml-property" translate="no" id="replaceEnter-prop"><span class="name">replaceEnter</span> : <span class="type">Transition</span></h3>
+<p>The transition animation applied to the incoming item during a replace operation.</p>
+<!-- @@@replaceEnter -->
+<!-- $$$replaceExit -->
+<h3 class="fn qml-member qml-property" translate="no" id="replaceExit-prop"><span class="name">replaceExit</span> : <span class="type">Transition</span></h3>
+<p>The transition animation applied to the outgoing item during a replace operation.</p>
+<!-- @@@replaceExit -->
+<h2>Signal Documentation</h2>
+<!-- $$$currentItemChanged[overload1]$$$currentItemChanged -->
+<h3 class="fn qml-member qml-method" translate="no" id="currentItemChanged-signal"><span class="name">currentItemChanged</span>()</h3>
+<p>Emitted when the <a href="qml-fluentui-stackview.html#currentItem-prop" translate="no">currentItem</a> changes, either by push, pop, or replace.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onCurrentItemChanged</code>.</p>
+</div><!-- @@@currentItemChanged -->
+<h2>Method Documentation</h2>
+<!-- $$$clear[overload1]$$$clear -->
+<h3 class="fn qml-member qml-method" translate="no" id="clear-method"><span class="type">void</span> <span class="name">clear</span>()</h3>
+<p>Removes all items from the stack.</p>
+<!-- @@@clear -->
+<!-- $$$pop[overload1]$$$pop -->
+<h3 class="fn qml-member qml-method" translate="no" id="pop-method"><span class="type">void</span> <span class="name">pop</span>()</h3>
+<p>Pops the top item from the stack, returning to the previous item.</p>
+<p><b>See also </b><a href="qml-fluentui-stackview.html#popEnter-prop" translate="no">popEnter</a> and <a href="qml-fluentui-stackview.html#popExit-prop" translate="no">popExit</a>.</p>
+<!-- @@@pop -->
+<!-- $$$push[overload1]$$$pushItemobject -->
+<h3 class="fn qml-member qml-method" translate="no" id="push-method"><span class="type">void</span> <span class="name">push</span>(<span class="type">Item</span> <i>item</i>, <span class="type">object</span> <i>properties</i>)</h3>
+<p>Pushes an item onto the stack. The optional <i translate="no">properties</i> argument can be used to set QML properties on the pushed item.</p>
+<p><b>See also </b><a href="qml-fluentui-stackview.html#pushEnter-prop" translate="no">pushEnter</a> and <a href="qml-fluentui-stackview.html#pushExit-prop" translate="no">pushExit</a>.</p>
+<!-- @@@push -->
+<!-- $$$replace[overload1]$$$replaceItemobject -->
+<h3 class="fn qml-member qml-method" translate="no" id="replace-method"><span class="type">void</span> <span class="name">replace</span>(<span class="type">Item</span> <i>item</i>, <span class="type">object</span> <i>properties</i>)</h3>
+<p>Replaces the top item on the stack with a new item without changing the stack depth.</p>
+<p><b>See also </b><a href="qml-fluentui-stackview.html#replaceEnter-prop" translate="no">replaceEnter</a> and <a href="qml-fluentui-stackview.html#replaceExit-prop" translate="no">replaceExit</a>.</p>
+<!-- @@@replace -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

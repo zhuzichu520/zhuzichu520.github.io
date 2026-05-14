@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- Chart.qdoc -->
+  <meta name="description" content="A chart component powered by Chart.js supporting multiple chart types and animations.">
+  <title>Chart QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>Chart</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+<li class="level2"><a href="#usage-example">Usage Example</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">Chart QML Type</h1>
+<!-- $$$Chart-brief -->
+<p>A chart component powered by Chart.js supporting multiple chart types and animations. <a href="#details">More...</a></p>
+<!-- @@@Chart -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-chart-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-chart.html#animationDuration-prop" translate="no">animationDuration</a></b> : double</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-chart.html#animationEasingType-prop" translate="no">animationEasingType</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-chart.html#animationRunning-prop" translate="no">animationRunning</a></b> : alias</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-chart.html#chartAnimationProgress-prop" translate="no">chartAnimationProgress</a></b> : double</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-chart.html#datas-prop" translate="no">datas</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-chart.html#options-prop" translate="no">options</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-chart.html#type-prop" translate="no">type</a></b> : string</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-chart.html#animationFinished-signal" translate="no">animationFinished</a></b>()</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-chart.html#animateToNewData-method" translate="no">animateToNewData</a></b>()</li>
+</ul>
+<!-- $$$Chart-description -->
+<h2 id="details">Detailed Description</h2>
+<p>Chart is a QML Canvas-based component that wraps the Chart.js library to render interactive charts. It supports all Chart.js chart types (bar, line, pie, doughnut, radar, polarArea, bubble, scatter) and provides animation, mouse event handling, and responsive resizing.</p>
+<h2 id="usage-example">Usage Example</h2>
+<pre class="qml" translate="no">
+ import QtQuick
+ import FluentUI.Controls
+
+ Chart {
+     anchors.centerIn: parent
+     width: 400
+     height: 300
+     type: &quot;bar&quot;
+     datas: {
+         labels: [&quot;Jan&quot;, &quot;Feb&quot;, &quot;Mar&quot;],
+         datasets: [{
+             label: &quot;Revenue&quot;,
+             data: [100, 200, 150]
+         }]
+     }
+     options: {
+         responsive: true,
+         scales: {
+             y: { beginAtZero: true }
+         }
+     }
+     animationDuration: 500
+ }
+</pre>
+<!-- @@@Chart -->
+<h2>Property Documentation</h2>
+<!-- $$$animationDuration -->
+<h3 class="fn qml-member qml-property" translate="no" id="animationDuration-prop"><span class="name">animationDuration</span> : <span class="type">double</span></h3>
+<p>The duration of the chart animation in milliseconds. Defaults to <code translate="no">Theme.slowAnimationDuration</code> (358 ms).</p>
+<p><b>See also </b><a href="qml-fluentui-controls-chart.html#animationEasingType-prop" translate="no">animationEasingType</a>.</p>
+<!-- @@@animationDuration -->
+<!-- $$$animationEasingType -->
+<h3 class="fn qml-member qml-property" translate="no" id="animationEasingType-prop"><span class="name">animationEasingType</span> : <span class="type">int</span></h3>
+<p>The easing curve used for chart animations. Defaults to <code translate="no">Theme.animationCurve</code> (<code translate="no">Easing.OutCubic</code>).</p>
+<p><b>See also </b><a href="qml-fluentui-controls-chart.html#animationDuration-prop" translate="no">animationDuration</a>.</p>
+<!-- @@@animationEasingType -->
+<!-- $$$animationRunning -->
+<h3 class="fn qml-member qml-property" translate="no" id="animationRunning-prop"><span class="name">animationRunning</span> : <span class="type">alias</span></h3>
+<p>Holds whether the chart animation is currently running. Setting this to <code translate="no">true</code> starts the animation; setting to <code translate="no">false</code> stops it.</p>
+<!-- @@@animationRunning -->
+<!-- $$$chartAnimationProgress -->
+<h3 class="fn qml-member qml-property" translate="no" id="chartAnimationProgress-prop"><span class="name">chartAnimationProgress</span> : <span class="type">double</span></h3>
+<p>The animation progress value ranging from 0.1 to 1.0. This property drives the chart's draw animation and is updated by the internal animator during the animation cycle.</p>
+<!-- @@@chartAnimationProgress -->
+<!-- $$$datas -->
+<h3 class="fn qml-member qml-property" translate="no" id="datas-prop"><span class="name">datas</span> : <span class="type">var</span></h3>
+<p>The data object conforming to the Chart.js data structure, containing <code translate="no">labels</code> and <code translate="no">datasets</code> arrays. Each dataset should have a <code translate="no">label</code> and <code translate="no">data</code> array.</p>
+<p><b>See also </b><a href="qml-fluentui-controls-chart.html#options-prop" translate="no">options</a>.</p>
+<!-- @@@datas -->
+<!-- $$$options -->
+<h3 class="fn qml-member qml-property" translate="no" id="options-prop"><span class="name">options</span> : <span class="type">var</span></h3>
+<p>The Chart.js configuration options object. This allows customization of scales, tooltips, legends, and other chart behavior as defined by the Chart.js library.</p>
+<p><b>See also </b><a href="qml-fluentui-controls-chart.html#datas-prop" translate="no">datas</a>.</p>
+<!-- @@@options -->
+<!-- $$$type -->
+<h3 class="fn qml-member qml-property" translate="no" id="type-prop"><span class="name">type</span> : <span class="type">string</span></h3>
+<p>The chart type. Supported values include <code translate="no">&quot;bar&quot;</code>, <code translate="no">&quot;line&quot;</code>, <code translate="no">&quot;pie&quot;</code>, <code translate="no">&quot;doughnut&quot;</code>, <code translate="no">&quot;radar&quot;</code>, <code translate="no">&quot;polarArea&quot;</code>, <code translate="no">&quot;bubble&quot;</code>, and <code translate="no">&quot;scatter&quot;</code>. This property determines which Chart.js chart type is used for rendering.</p>
+<!-- @@@type -->
+<h2>Signal Documentation</h2>
+<!-- $$$animationFinished[overload1]$$$animationFinished -->
+<h3 class="fn qml-member qml-method" translate="no" id="animationFinished-signal"><span class="type">void</span> <span class="name">animationFinished</span>()</h3>
+<p>Emitted when the chart animation completes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onAnimationFinished</code>.</p>
+</div><!-- @@@animationFinished -->
+<h2>Method Documentation</h2>
+<!-- $$$animateToNewData[overload1]$$$animateToNewData -->
+<h3 class="fn qml-member qml-method" translate="no" id="animateToNewData-method"><span class="type">void</span> <span class="name">animateToNewData</span>()</h3>
+<p>Triggers the chart to animate from its current state to display newly assigned data. Call this after updating <code translate="no">datas</code> or <code translate="no">options</code> properties to smoothly transition the visual representation.</p>
+<!-- @@@animateToNewData -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

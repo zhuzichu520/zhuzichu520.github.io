@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- RangeSlider.qdoc -->
+  <meta name="description" content="A styled dual-handle range slider with Fluent Design.">
+  <title>RangeSlider QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-qmlmodule.html" translate="no">FluentUI</a></li>
+<li>RangeSlider</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">RangeSlider QML Type</h1>
+<!-- $$$RangeSlider-brief -->
+<p>A styled dual-handle range slider with Fluent Design. <a href="#details">More...</a></p>
+<!-- @@@RangeSlider -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-rangeslider-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-rangeslider.html#accentColor-prop" translate="no">accentColor</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-rangeslider.html#enabled-prop" translate="no">enabled</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-rangeslider.html#first-prop" translate="no">first</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-rangeslider.html#from-prop" translate="no">from</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-rangeslider.html#horizontal-prop" translate="no">horizontal</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-rangeslider.html#second-prop" translate="no">second</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-rangeslider.html#stepSize-prop" translate="no">stepSize</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-rangeslider.html#to-prop" translate="no">to</a></b> : real</li>
+</ul>
+<!-- $$$RangeSlider-description -->
+<h2 id="details">Detailed Description</h2>
+<p>RangeSlider allows users to select a range of values by dragging two handles along a track. The <a href="qml-fluentui-rangeslider.html#first-prop" translate="no">first</a> and <a href="qml-fluentui-rangeslider.html#second-prop" translate="no">second</a> properties define the lower and upper bounds of the selected range respectively.</p>
+<!-- @@@RangeSlider -->
+<h2>Property Documentation</h2>
+<!-- $$$accentColor -->
+<h3 class="fn qml-member qml-property" translate="no" id="accentColor-prop"><span class="name">accentColor</span> : <span class="type">var</span></h3>
+<p>The accent color used for the slider track fill between handles. Can be a <code translate="no">color</code>, <code translate="no">string</code>, or <code translate="no">Qt.rgba</code> value.</p>
+<!-- @@@accentColor -->
+<!-- $$$enabled -->
+<h3 class="fn qml-member qml-property" translate="no" id="enabled-prop"><span class="name">enabled</span> : <span class="type">bool</span></h3>
+<p>Whether the slider can be interacted with. When <code translate="no">false</code>, the control appears disabled and does not accept user input.</p>
+<!-- @@@enabled -->
+<!-- $$$first -->
+<h3 class="fn qml-member qml-property" translate="no" id="first-prop"><span class="name">first</span> : <span class="type">real</span></h3>
+<p>The value of the first (lower) handle. Must be less than or equal to <a href="qml-fluentui-rangeslider.html#second-prop" translate="no">second</a>.</p>
+<!-- @@@first -->
+<!-- $$$from -->
+<h3 class="fn qml-member qml-property" translate="no" id="from-prop"><span class="name">from</span> : <span class="type">real</span></h3>
+<p>The starting value of the slider range. Defaults to <code translate="no">0.0</code>.</p>
+<!-- @@@from -->
+<!-- $$$horizontal -->
+<h3 class="fn qml-member qml-property" translate="no" id="horizontal-prop"><span class="name">horizontal</span> : <span class="type">bool</span></h3>
+<p>Whether the slider is oriented horizontally. When <code translate="no">false</code>, the slider is oriented vertically.</p>
+<!-- @@@horizontal -->
+<!-- $$$second -->
+<h3 class="fn qml-member qml-property" translate="no" id="second-prop"><span class="name">second</span> : <span class="type">real</span></h3>
+<p>The value of the second (upper) handle. Must be greater than or equal to <a href="qml-fluentui-rangeslider.html#first-prop" translate="no">first</a>.</p>
+<!-- @@@second -->
+<!-- $$$stepSize -->
+<h3 class="fn qml-member qml-property" translate="no" id="stepSize-prop"><span class="name">stepSize</span> : <span class="type">real</span></h3>
+<p>The step increment between valid values. Defaults to <code translate="no">0.0</code>, allowing continuous (smooth) sliding.</p>
+<!-- @@@stepSize -->
+<!-- $$$to -->
+<h3 class="fn qml-member qml-property" translate="no" id="to-prop"><span class="name">to</span> : <span class="type">real</span></h3>
+<p>The ending value of the slider range. Defaults to <code translate="no">1.0</code>.</p>
+<!-- @@@to -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

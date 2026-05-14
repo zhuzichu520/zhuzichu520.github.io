@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- SpinBox.qdoc -->
+  <meta name="description" content="A styled numeric spin box with increment and decrement controls.">
+  <title>SpinBox QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-qmlmodule.html" translate="no">FluentUI</a></li>
+<li>SpinBox</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">SpinBox QML Type</h1>
+<!-- $$$SpinBox-brief -->
+<p>A styled numeric spin box with increment and decrement controls. <a href="#details">More...</a></p>
+<!-- @@@SpinBox -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-spinbox-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-spinbox.html#editable-prop" translate="no">editable</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-spinbox.html#font-prop" translate="no">font</a></b> : font</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-spinbox.html#from-prop" translate="no">from</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-spinbox.html#stepSize-prop" translate="no">stepSize</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-spinbox.html#textFromValue-prop" translate="no">textFromValue</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-spinbox.html#to-prop" translate="no">to</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-spinbox.html#value-prop" translate="no">value</a></b> : real</li>
+</ul>
+<!-- $$$SpinBox-description -->
+<h2 id="details">Detailed Description</h2>
+<p>SpinBox allows the user to select a numeric value by either typing directly into the text field or using the up and down buttons to increment and decrement the value within a specified range.</p>
+<!-- @@@SpinBox -->
+<h2>Property Documentation</h2>
+<!-- $$$editable -->
+<h3 class="fn qml-member qml-property" translate="no" id="editable-prop"><span class="name">editable</span> : <span class="type">bool</span></h3>
+<p>Whether the text field of the spin box is editable. When <code translate="no">true</code>, the user can type a value directly. When <code translate="no">false</code>, the value can only be changed via the buttons or keyboard arrows.</p>
+<!-- @@@editable -->
+<!-- $$$font -->
+<h3 class="fn qml-member qml-property" translate="no" id="font-prop"><span class="name">font</span> : <span class="type">font</span></h3>
+<p>The font used for the spin box text.</p>
+<!-- @@@font -->
+<!-- $$$from -->
+<h3 class="fn qml-member qml-property" translate="no" id="from-prop"><span class="name">from</span> : <span class="type">real</span></h3>
+<p>The minimum value of the spin box range. Defaults to <code translate="no">0.0</code>.</p>
+<!-- @@@from -->
+<!-- $$$stepSize -->
+<h3 class="fn qml-member qml-property" translate="no" id="stepSize-prop"><span class="name">stepSize</span> : <span class="type">real</span></h3>
+<p>The amount by which the value is incremented or decremented when the user clicks the up or down buttons. Defaults to <code translate="no">1.0</code>.</p>
+<!-- @@@stepSize -->
+<!-- $$$textFromValue -->
+<h3 class="fn qml-member qml-property" translate="no" id="textFromValue-prop"><span class="name">textFromValue</span> : <span class="type">var</span></h3>
+<p>A callback function that converts the numeric value to a string for display. Can be used to customize the formatting, such as adding units or decimal places.</p>
+<!-- @@@textFromValue -->
+<!-- $$$to -->
+<h3 class="fn qml-member qml-property" translate="no" id="to-prop"><span class="name">to</span> : <span class="type">real</span></h3>
+<p>The maximum value of the spin box range. Defaults to <code translate="no">99.0</code>.</p>
+<!-- @@@to -->
+<!-- $$$value -->
+<h3 class="fn qml-member qml-property" translate="no" id="value-prop"><span class="name">value</span> : <span class="type">real</span></h3>
+<p>The current value of the spin box, constrained between <a href="qml-fluentui-spinbox.html#from-prop" translate="no">from</a> and <a href="qml-fluentui-spinbox.html#to-prop" translate="no">to</a>.</p>
+<!-- @@@value -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- TreeViewDelegate.qdoc -->
+  <meta name="description" content="A styled tree view item delegate.">
+  <title>TreeViewDelegate QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-qmlmodule.html" translate="no">FluentUI</a></li>
+<li>TreeViewDelegate</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">TreeViewDelegate QML Type</h1>
+<!-- $$$TreeViewDelegate-brief -->
+<p>A styled tree view item delegate. <a href="#details">More...</a></p>
+<!-- @@@TreeViewDelegate -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-treeviewdelegate-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-treeviewdelegate.html#current-prop" translate="no">current</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-treeviewdelegate.html#depth-prop" translate="no">depth</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-treeviewdelegate.html#expanded-prop" translate="no">expanded</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-treeviewdelegate.html#font-prop" translate="no">font</a></b> : font</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-treeviewdelegate.html#hasChildren-prop" translate="no">hasChildren</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-treeviewdelegate.html#highlighted-prop" translate="no">highlighted</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-treeviewdelegate.html#text-prop" translate="no">text</a></b> : string</li>
+</ul>
+<!-- $$$TreeViewDelegate-description -->
+<h2 id="details">Detailed Description</h2>
+<p>TreeViewDelegate provides the visual representation for items in a TreeView. It displays indentation based on the item depth, expand/collapse indicators for items with children, and visual states for selection and highlighting.</p>
+<!-- @@@TreeViewDelegate -->
+<h2>Property Documentation</h2>
+<!-- $$$current -->
+<h3 class="fn qml-member qml-property" translate="no" id="current-prop"><span class="name">current</span> : <span class="type">bool</span></h3>
+<p>Whether the item is the current (active) item in the tree view.</p>
+<!-- @@@current -->
+<!-- $$$depth -->
+<h3 class="fn qml-member qml-property" translate="no" id="depth-prop"><span class="name">depth</span> : <span class="type">int</span></h3>
+<p>The nesting depth of the item in the tree hierarchy. Root items have a depth of <code translate="no">0</code>.</p>
+<!-- @@@depth -->
+<!-- $$$expanded -->
+<h3 class="fn qml-member qml-property" translate="no" id="expanded-prop"><span class="name">expanded</span> : <span class="type">bool</span></h3>
+<p>Whether the item is currently expanded to show its children.</p>
+<!-- @@@expanded -->
+<!-- $$$font -->
+<h3 class="fn qml-member qml-property" translate="no" id="font-prop"><span class="name">font</span> : <span class="type">font</span></h3>
+<p>The font used for the item text.</p>
+<!-- @@@font -->
+<!-- $$$hasChildren -->
+<h3 class="fn qml-member qml-property" translate="no" id="hasChildren-prop"><span class="name">hasChildren</span> : <span class="type">bool</span></h3>
+<p>Whether the item has child items and can be expanded.</p>
+<!-- @@@hasChildren -->
+<!-- $$$highlighted -->
+<h3 class="fn qml-member qml-property" translate="no" id="highlighted-prop"><span class="name">highlighted</span> : <span class="type">bool</span></h3>
+<p>Whether the item is highlighted (focused or selected by the user).</p>
+<!-- @@@highlighted -->
+<!-- $$$text -->
+<h3 class="fn qml-member qml-property" translate="no" id="text-prop"><span class="name">text</span> : <span class="type">string</span></h3>
+<p>The text displayed for the tree view item.</p>
+<!-- @@@text -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

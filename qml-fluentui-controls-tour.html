@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- Tour.qdoc -->
+  <meta name="description" content="A guided tour overlay for feature introduction, with a page indicator.">
+  <title>Tour QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>Tour</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">Tour QML Type</h1>
+<!-- $$$Tour-brief -->
+<p>A guided tour overlay for feature introduction, with a page indicator. <a href="#details">More...</a></p>
+<!-- @@@Tour -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-tour-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tour.html#backgroundColor-prop" translate="no">backgroundColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tour.html#finishText-prop" translate="no">finishText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tour.html#index-prop" translate="no">index</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tour.html#indicator-prop" translate="no">indicator</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tour.html#maskColor-prop" translate="no">maskColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tour.html#nextText-prop" translate="no">nextText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tour.html#offset-prop" translate="no">offset</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tour.html#offsetX-prop" translate="no">offsetX</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tour.html#offsetY-prop" translate="no">offsetY</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tour.html#popupItem-prop" translate="no">popupItem</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tour.html#previousText-prop" translate="no">previousText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tour.html#radius-prop" translate="no">radius</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tour.html#steps-prop" translate="no">steps</a></b> : list&lt;QtObject&gt;</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-tour.html#open-method" translate="no">open</a></b>()</li>
+</ul>
+<!-- $$$Tour-description -->
+<h2 id="details">Detailed Description</h2>
+<p>Tour provides an interactive overlay that guides users through the application's features step by step. It highlights target areas with a masked overlay and displays popup bubbles with instructional content. The step indicator defaults to <a href="qml-fluentui-pageindicator.html" translate="no">PageIndicator</a> with a smooth caterpillar-like sliding animation.</p>
+<!-- @@@Tour -->
+<h2>Property Documentation</h2>
+<!-- $$$backgroundColor -->
+<h3 class="fn qml-member qml-property" translate="no" id="backgroundColor-prop"><span class="name">backgroundColor</span> : <span class="type">color</span></h3>
+<p>The background color of the tour popup bubble.</p>
+<!-- @@@backgroundColor -->
+<!-- $$$finishText -->
+<h3 class="fn qml-member qml-property" translate="no" id="finishText-prop"><span class="name">finishText</span> : <span class="type">string</span></h3>
+<p>The text displayed on the finish button of the last tour step.</p>
+<!-- @@@finishText -->
+<!-- $$$index -->
+<h3 class="fn qml-member qml-property" translate="no" id="index-prop"><span class="name">index</span> : <span class="type">int</span></h3>
+<p>The index of the currently displayed step. Defaults to <code translate="no">0</code>. Changing this property programmatically navigates to the specified step.</p>
+<!-- @@@index -->
+<!-- $$$indicator -->
+<h3 class="fn qml-member qml-property" translate="no" id="indicator-prop"><span class="name">indicator</span> : <span class="type">Component</span></h3>
+<p>A custom component for the step indicator displayed in the tour popup. Defaults to a <a href="qml-fluentui-pageindicator.html" translate="no">PageIndicator</a> with a smooth pill-sliding animation. The component receives <code translate="no">count</code> and <code translate="no">currentIndex</code> properties (as well as the legacy <code translate="no">total</code> and <code translate="no">current</code> properties for backward compatibility).</p>
+<!-- @@@indicator -->
+<!-- $$$maskColor -->
+<h3 class="fn qml-member qml-property" translate="no" id="maskColor-prop"><span class="name">maskColor</span> : <span class="type">color</span></h3>
+<p>The color of the overlay mask that dims the area outside the highlighted target.</p>
+<!-- @@@maskColor -->
+<!-- $$$nextText -->
+<h3 class="fn qml-member qml-property" translate="no" id="nextText-prop"><span class="name">nextText</span> : <span class="type">string</span></h3>
+<p>The text displayed on the next step button.</p>
+<!-- @@@nextText -->
+<!-- $$$offset -->
+<h3 class="fn qml-member qml-property" translate="no" id="offset-prop"><span class="name">offset</span> : <span class="type">int</span></h3>
+<p>The default offset from the target item edges in pixels. Defaults to <code translate="no">5</code>. Used when <code translate="no">offsetX</code> or <code translate="no">offsetY</code> are not explicitly set.</p>
+<!-- @@@offset -->
+<!-- $$$offsetX -->
+<h3 class="fn qml-member qml-property" translate="no" id="offsetX-prop"><span class="name">offsetX</span> : <span class="type">int</span></h3>
+<p>The horizontal offset from the target item in pixels. Overrides the <code translate="no">offset</code> property for the horizontal axis.</p>
+<!-- @@@offsetX -->
+<!-- $$$offsetY -->
+<h3 class="fn qml-member qml-property" translate="no" id="offsetY-prop"><span class="name">offsetY</span> : <span class="type">int</span></h3>
+<p>The vertical offset from the target item in pixels. Overrides the <code translate="no">offset</code> property for the vertical axis.</p>
+<!-- @@@offsetY -->
+<!-- $$$popupItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="popupItem-prop"><span class="name">popupItem</span> : <span class="type">var</span></h3>
+<p>The popup item instance used to display tour step content. This property is read-only and provides access to the currently active popup.</p>
+<!-- @@@popupItem -->
+<!-- $$$previousText -->
+<h3 class="fn qml-member qml-property" translate="no" id="previousText-prop"><span class="name">previousText</span> : <span class="type">string</span></h3>
+<p>The text displayed on the previous step button.</p>
+<!-- @@@previousText -->
+<!-- $$$radius -->
+<h3 class="fn qml-member qml-property" translate="no" id="radius-prop"><span class="name">radius</span> : <span class="type">int</span></h3>
+<p>The corner radius of the highlighted area. Defaults to <code translate="no">4</code>.</p>
+<!-- @@@radius -->
+<!-- $$$steps -->
+<h3 class="fn qml-member qml-property" translate="no" id="steps-prop"><span class="name">steps</span> : <span class="type">list</span>&lt;<span class="type">QtObject</span>&gt;</h3>
+<p>The list of tour step definitions. Each step typically specifies a target item, title, description, and optional configuration for the popup position and appearance.</p>
+<!-- @@@steps -->
+<h2>Method Documentation</h2>
+<!-- $$$open[overload1]$$$open -->
+<h3 class="fn qml-member qml-method" translate="no" id="open-method"><span class="type">void</span> <span class="name">open</span>()</h3>
+<p>Opens the tour overlay starting from the first step (index 0).</p>
+<!-- @@@open -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

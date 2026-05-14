@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- Breadcrumb.qdoc -->
+  <meta name="description" content="A breadcrumb navigation trail.">
+  <title>Breadcrumb QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>Breadcrumb</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">Breadcrumb QML Type</h1>
+<!-- $$$Breadcrumb-brief -->
+<p>A breadcrumb navigation trail. <a href="#details">More...</a></p>
+<!-- @@@Breadcrumb -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-breadcrumb-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-breadcrumb.html#font-prop" translate="no">font</a></b> : font</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-breadcrumb.html#items-prop" translate="no">items</a></b> : list</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-breadcrumb.html#moreSize-prop" translate="no">moreSize</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-breadcrumb.html#moreSpacing-prop" translate="no">moreSpacing</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-breadcrumb.html#separator-prop" translate="no">separator</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-breadcrumb.html#spacing-prop" translate="no">spacing</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-breadcrumb.html#textRole-prop" translate="no">textRole</a></b> : string</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-breadcrumb.html#clickItem-signal" translate="no">clickItem</a></b>(var <i>model</i>)</li>
+</ul>
+<!-- $$$Breadcrumb-description -->
+<h2 id="details">Detailed Description</h2>
+<p>Breadcrumb displays a horizontal trail of links that reflect the user's current location within the application hierarchy. Each item is separated by a configurable separator component.</p>
+<!-- @@@Breadcrumb -->
+<h2>Property Documentation</h2>
+<!-- $$$font -->
+<h3 class="fn qml-member qml-property" translate="no" id="font-prop"><span class="name">font</span> : <span class="type">font</span></h3>
+<p>The font used for breadcrumb item text.</p>
+<!-- @@@font -->
+<!-- $$$items -->
+<h3 class="fn qml-member qml-property" translate="no" id="items-prop"><span class="name">items</span> : <span class="type">list</span></h3>
+<p>The list of items displayed in the breadcrumb trail.</p>
+<!-- @@@items -->
+<!-- $$$moreSize -->
+<h3 class="fn qml-member qml-property" translate="no" id="moreSize-prop"><span class="name">moreSize</span> : <span class="type">int</span></h3>
+<p>The size of the &quot;more&quot; indicator shown when items overflow. Defaults to <code translate="no">24</code>.</p>
+<!-- @@@moreSize -->
+<!-- $$$moreSpacing -->
+<h3 class="fn qml-member qml-property" translate="no" id="moreSpacing-prop"><span class="name">moreSpacing</span> : <span class="type">int</span></h3>
+<p>The spacing around the &quot;more&quot; indicator.</p>
+<!-- @@@moreSpacing -->
+<!-- $$$separator -->
+<h3 class="fn qml-member qml-property" translate="no" id="separator-prop"><span class="name">separator</span> : <span class="type">Component</span></h3>
+<p>A Component that creates the separator shown between items.</p>
+<!-- @@@separator -->
+<!-- $$$spacing -->
+<h3 class="fn qml-member qml-property" translate="no" id="spacing-prop"><span class="name">spacing</span> : <span class="type">int</span></h3>
+<p>The spacing between breadcrumb items. Defaults to <code translate="no">10</code>.</p>
+<!-- @@@spacing -->
+<!-- $$$textRole -->
+<h3 class="fn qml-member qml-property" translate="no" id="textRole-prop"><span class="name">textRole</span> : <span class="type">string</span></h3>
+<p>The model role used to extract display text from each item. Defaults to <code translate="no">&quot;title&quot;</code>.</p>
+<!-- @@@textRole -->
+<h2>Signal Documentation</h2>
+<!-- $$$clickItem[overload1]$$$clickItemvar -->
+<h3 class="fn qml-member qml-method" translate="no" id="clickItem-signal"><span class="type">void</span> <span class="name">clickItem</span>(<span class="type">var</span> <i>model</i>)</h3>
+<p>Emitted when a breadcrumb item is clicked. The <i translate="no">model</i> parameter carries the data of the clicked item.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onClickItem</code>.</p>
+</div><!-- @@@clickItem -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

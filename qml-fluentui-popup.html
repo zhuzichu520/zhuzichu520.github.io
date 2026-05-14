@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- Popup.qdoc -->
+  <meta name="description" content="A styled popup container for overlays.">
+  <title>Popup QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-qmlmodule.html" translate="no">FluentUI</a></li>
+<li>Popup</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">Popup QML Type</h1>
+<!-- $$$Popup-brief -->
+<p>A styled popup container for overlays. <a href="#details">More...</a></p>
+<!-- @@@Popup -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-popup-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#closePolicy-prop" translate="no">closePolicy</a></b> : enumeration</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#contentHeight-prop" translate="no">contentHeight</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#contentItem-prop" translate="no">contentItem</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#contentWidth-prop" translate="no">contentWidth</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#height-prop" translate="no">height</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#margins-prop" translate="no">margins</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#modal-prop" translate="no">modal</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#open-prop" translate="no">open</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#padding-prop" translate="no">padding</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#width-prop" translate="no">width</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#x-prop" translate="no">x</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#y-prop" translate="no">y</a></b> : real</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#closed-signal" translate="no">closed</a></b>()</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-popup.html#opened-signal" translate="no">opened</a></b>()</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-popup.html#close-method" translate="no">close</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-popup.html#open-method" translate="no">open</a></b>()</li>
+</ul>
+<!-- $$$Popup-description -->
+<h2 id="details">Detailed Description</h2>
+<p>Popup provides a styled overlay container that can display content above the current window. It supports modal and modeless modes, configurable close policies, and customizable margins and padding. The popup can be opened and closed programmatically and emits signals when its visibility changes.</p>
+<!-- @@@Popup -->
+<h2>Property Documentation</h2>
+<!-- $$$closePolicy -->
+<h3 class="fn qml-member qml-property" translate="no" id="closePolicy-prop"><span class="name">closePolicy</span> : <span class="type">enumeration</span></h3>
+<p>Determines the conditions under which the popup is automatically closed. Common values include <code translate="no">Popup.CloseOnEscape</code>, <code translate="no">Popup.CloseOnPressOutside</code>, <code translate="no">Popup.CloseOnReleaseOutside</code>, and <code translate="no">Popup.NoAutoClose</code>.</p>
+<!-- @@@closePolicy -->
+<!-- $$$contentHeight -->
+<h3 class="fn qml-member qml-property" translate="no" id="contentHeight-prop"><span class="name">contentHeight</span> : <span class="type">real</span></h3>
+<p>The height of the content area inside the popup, excluding margins and padding.</p>
+<!-- @@@contentHeight -->
+<!-- $$$contentItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="contentItem-prop"><span class="name">contentItem</span> : <span class="type">Item</span></h3>
+<p>The visual content item displayed inside the popup.</p>
+<!-- @@@contentItem -->
+<!-- $$$contentWidth -->
+<h3 class="fn qml-member qml-property" translate="no" id="contentWidth-prop"><span class="name">contentWidth</span> : <span class="type">real</span></h3>
+<p>The width of the content area inside the popup, excluding margins and padding.</p>
+<!-- @@@contentWidth -->
+<!-- $$$height -->
+<h3 class="fn qml-member qml-property" translate="no" id="height-prop"><span class="name">height</span> : <span class="type">real</span></h3>
+<p>The height of the popup.</p>
+<!-- @@@height -->
+<!-- $$$margins -->
+<h3 class="fn qml-member qml-property" translate="no" id="margins-prop"><span class="name">margins</span> : <span class="type">real</span></h3>
+<p>The margins around the popup content within the popup item. This affects the placement of the content inside the popup frame.</p>
+<!-- @@@margins -->
+<!-- $$$modal -->
+<h3 class="fn qml-member qml-property" translate="no" id="modal-prop"><span class="name">modal</span> : <span class="type">bool</span></h3>
+<p>Whether the popup blocks input to other content behind it. When <code translate="no">true</code>, events outside the popup are blocked.</p>
+<!-- @@@modal -->
+<!-- $$$open -->
+<h3 class="fn qml-member qml-property" translate="no" id="open-prop"><span class="name">open</span> : <span class="type">bool</span></h3>
+<p>Whether the popup is currently open. Set to <code translate="no">true</code> to open the popup and <code translate="no">false</code> to close it.</p>
+<!-- @@@open -->
+<!-- $$$padding -->
+<h3 class="fn qml-member qml-property" translate="no" id="padding-prop"><span class="name">padding</span> : <span class="type">real</span></h3>
+<p>The padding inside the popup, determining the space between the popup border and its content item.</p>
+<!-- @@@padding -->
+<!-- $$$width -->
+<h3 class="fn qml-member qml-property" translate="no" id="width-prop"><span class="name">width</span> : <span class="type">real</span></h3>
+<p>The width of the popup.</p>
+<!-- @@@width -->
+<!-- $$$x -->
+<h3 class="fn qml-member qml-property" translate="no" id="x-prop"><span class="name">x</span> : <span class="type">real</span></h3>
+<p>The x-coordinate of the popup within its parent.</p>
+<!-- @@@x -->
+<!-- $$$y -->
+<h3 class="fn qml-member qml-property" translate="no" id="y-prop"><span class="name">y</span> : <span class="type">real</span></h3>
+<p>The y-coordinate of the popup within its parent.</p>
+<!-- @@@y -->
+<h2>Signal Documentation</h2>
+<!-- $$$closed[overload1]$$$closed -->
+<h3 class="fn qml-member qml-method" translate="no" id="closed-signal"><span class="name">closed</span>()</h3>
+<p>Emitted when the popup has been closed, after the close animation has completed.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onClosed</code>.</p>
+</div><!-- @@@closed -->
+<!-- $$$opened[overload1]$$$opened -->
+<h3 class="fn qml-member qml-method" translate="no" id="opened-signal"><span class="name">opened</span>()</h3>
+<p>Emitted when the popup has been opened, after the open animation has completed.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onOpened</code>.</p>
+</div><!-- @@@opened -->
+<h2>Method Documentation</h2>
+<!-- $$$close[overload1]$$$close -->
+<h3 class="fn qml-member qml-method" translate="no" id="close-method"><span class="type">void</span> <span class="name">close</span>()</h3>
+<p>Closes the popup, hiding it from view. This is equivalent to setting the <a href="qml-fluentui-popup.html#open-method" translate="no">open</a> property to <code translate="no">false</code>.</p>
+<!-- @@@close -->
+<!-- $$$open[overload1]$$$open -->
+<h3 class="fn qml-member qml-method" translate="no" id="open-method"><span class="type">void</span> <span class="name">open</span>()</h3>
+<p>Opens the popup, making it visible. This is equivalent to setting the open property to <code translate="no">true</code>.</p>
+<!-- @@@open -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

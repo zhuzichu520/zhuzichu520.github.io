@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- NavigationView.qdoc -->
+  <meta name="description" content="A complete navigation container with a sidebar.">
+  <title>NavigationView QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>NavigationView</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+<li class="level2"><a href="#usage-example">Usage Example</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">NavigationView QML Type</h1>
+<!-- $$$NavigationView-brief -->
+<p>A complete navigation container with a sidebar. <a href="#details">More...</a></p>
+<!-- @@@NavigationView -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-navigationview-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#appBarHeight-prop" translate="no">appBarHeight</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#autoSuggestBox-prop" translate="no">autoSuggestBox</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#autoSuggestBoxReplacement-prop" translate="no">autoSuggestBoxReplacement</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#displayMode-prop" translate="no">displayMode</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#footerItems-prop" translate="no">footerItems</a></b> : list</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#goBackButton-prop" translate="no">goBackButton</a></b> : AbstractButton</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#items-prop" translate="no">items</a></b> : list</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#leading-prop" translate="no">leading</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#leadingItem-prop" translate="no">leadingItem</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#logo-prop" translate="no">logo</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#logoDelegate-prop" translate="no">logoDelegate</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#router-prop" translate="no">router</a></b> : PageRouter</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#routerView-prop" translate="no">routerView</a></b> : PageRouterView</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#sideBarFooterView-prop" translate="no">sideBarFooterView</a></b> : ListView</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#sideBarShadow-prop" translate="no">sideBarShadow</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#sideBarView-prop" translate="no">sideBarView</a></b> : ListView</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#sideBarWidth-prop" translate="no">sideBarWidth</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#sideItemDelegate-prop" translate="no">sideItemDelegate</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#sideItemHeight-prop" translate="no">sideItemHeight</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#sidebar-prop" translate="no">sidebar</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#title-prop" translate="no">title</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#titleBarTopMargin-prop" translate="no">titleBarTopMargin</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#topBarHeight-prop" translate="no">topBarHeight</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#trailing-prop" translate="no">trailing</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-navigationview.html#trailingItem-prop" translate="no">trailingItem</a></b> : Item</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-navigationview.html#rightTap-signal" translate="no">rightTap</a></b>(var <i>item</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-navigationview.html#sourceItemsChanged-signal" translate="no">sourceItemsChanged</a></b>(var <i>sourceItems</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-navigationview.html#tap-signal" translate="no">tap</a></b>(var <i>item</i>)</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-navigationview.html#go-method" translate="no">go</a></b>(url <i>url</i>, var <i>argument</i>)</li>
+</ul>
+<!-- $$$NavigationView-description -->
+<h2 id="details">Detailed Description</h2>
+<p>NavigationView provides a comprehensive navigation framework with a collapsible sidebar, top app bar, and support for routing. It supports multiple display modes that automatically adapt at configurable breakpoints, and provides extensive customization options for items, headers, footers, and visual styling.</p>
+<h2 id="usage-example">Usage Example</h2>
+<pre class="qml" translate="no">
+ import QtQuick
+ import FluentUI.Controls
+
+ <span class="type"><a href="qml-fluentui-controls-navigationview.html" translate="no">NavigationView</a></span> {
+     <span class="name">title</span>: <span class="string">&quot;My App&quot;</span>
+     <span class="name">items</span>: [
+         <span class="type"><a href="qml-fluentui-controls-paneitem.html" translate="no">PaneItem</a></span> { <span class="name">title</span>: <span class="string">&quot;Home&quot;</span>; <span class="name">icon</span>: <span class="string">&quot;home&quot;</span>; <span class="name">key</span>: <span class="string">&quot;home&quot;</span> },
+         <span class="type"><a href="qml-fluentui-controls-paneitemexpander.html" translate="no">PaneItemExpander</a></span> {
+             <span class="name">title</span>: <span class="string">&quot;Settings&quot;</span>
+             <span class="name">icon</span>: <span class="string">&quot;settings&quot;</span>
+             <span class="name">children</span>: [
+                 <span class="type"><a href="qml-fluentui-controls-paneitem.html" translate="no">PaneItem</a></span> { <span class="name">title</span>: <span class="string">&quot;General&quot;</span>; <span class="name">key</span>: <span class="string">&quot;general&quot;</span> },
+                 <span class="type"><a href="qml-fluentui-controls-paneitem.html" translate="no">PaneItem</a></span> { <span class="name">title</span>: <span class="string">&quot;Account&quot;</span>; <span class="name">key</span>: <span class="string">&quot;account&quot;</span> }
+             ]
+         }
+     ]
+     <span class="name">footerItems</span>: [
+         <span class="type"><a href="qml-fluentui-controls-paneitem.html" translate="no">PaneItem</a></span> { <span class="name">title</span>: <span class="string">&quot;About&quot;</span>; <span class="name">icon</span>: <span class="string">&quot;info&quot;</span>; <span class="name">key</span>: <span class="string">&quot;about&quot;</span> }
+     ]
+ }
+</pre>
+<!-- @@@NavigationView -->
+<h2>Property Documentation</h2>
+<!-- $$$appBarHeight -->
+<h3 class="fn qml-member qml-property" translate="no" id="appBarHeight-prop"><span class="name">appBarHeight</span> : <span class="type">int</span></h3>
+<p>The height of the top app bar area. Defaults to 48 pixels.</p>
+<!-- @@@appBarHeight -->
+<!-- $$$autoSuggestBox -->
+<h3 class="fn qml-member qml-property" translate="no" id="autoSuggestBox-prop"><span class="name">autoSuggestBox</span> : <span class="type">Item</span></h3>
+<p>The auto-suggest search box item displayed in the app bar.</p>
+<!-- @@@autoSuggestBox -->
+<!-- $$$autoSuggestBoxReplacement -->
+<h3 class="fn qml-member qml-property" translate="no" id="autoSuggestBoxReplacement-prop"><span class="name">autoSuggestBoxReplacement</span> : <span class="type">Component</span></h3>
+<p>A custom Component that replaces the default auto-suggest box.</p>
+<!-- @@@autoSuggestBoxReplacement -->
+<!-- $$$displayMode -->
+<h3 class="fn qml-member qml-property" translate="no" id="displayMode-prop"><span class="name">displayMode</span> : <span class="type">int</span></h3>
+<p>The display mode of the navigation. Defaults to <code translate="no">NavigationViewType.Auto</code>. Other modes include <code translate="no">NavigationViewType.Minimal</code>, <code translate="no">NavigationViewType.Compact</code>, and <code translate="no">NavigationViewType.Open</code>. In Auto mode, the display adapts based on the available width.</p>
+<!-- @@@displayMode -->
+<!-- $$$footerItems -->
+<h3 class="fn qml-member qml-property" translate="no" id="footerItems-prop"><span class="name">footerItems</span> : <span class="type">list</span></h3>
+<p>The list of footer navigation items displayed at the bottom of the sidebar.</p>
+<!-- @@@footerItems -->
+<!-- $$$goBackButton -->
+<h3 class="fn qml-member qml-property" translate="no" id="goBackButton-prop"><span class="name">goBackButton</span> : <span class="type">AbstractButton</span></h3>
+<p>The button used for navigating back in the page stack.</p>
+<!-- @@@goBackButton -->
+<!-- $$$items -->
+<h3 class="fn qml-member qml-property" translate="no" id="items-prop"><span class="name">items</span> : <span class="type">list</span></h3>
+<p>The list of primary navigation items. Typically contains <a href="qml-fluentui-controls-paneitem.html" translate="no">PaneItem</a>, <a href="qml-fluentui-controls-paneitemexpander.html" translate="no">PaneItemExpander</a>, <a href="qml-fluentui-controls-paneitemheader.html" translate="no">PaneItemHeader</a>, and <a href="qml-fluentui-controls-paneitemseparator.html" translate="no">PaneItemSeparator</a> objects.</p>
+<!-- @@@items -->
+<!-- $$$leading -->
+<h3 class="fn qml-member qml-property" translate="no" id="leading-prop"><span class="name">leading</span> : <span class="type">Component</span></h3>
+<p>A custom Component displayed at the leading edge of the app bar.</p>
+<!-- @@@leading -->
+<!-- $$$leadingItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="leadingItem-prop"><span class="name">leadingItem</span> : <span class="type">Item</span></h3>
+<p>The instantiated item from the leading Component. Read-only.</p>
+<!-- @@@leadingItem -->
+<!-- $$$logo -->
+<h3 class="fn qml-member qml-property" translate="no" id="logo-prop"><span class="name">logo</span> : <span class="type">var</span></h3>
+<p>An optional logo image source displayed alongside the title.</p>
+<!-- @@@logo -->
+<!-- $$$logoDelegate -->
+<h3 class="fn qml-member qml-property" translate="no" id="logoDelegate-prop"><span class="name">logoDelegate</span> : <span class="type">Component</span></h3>
+<p>A custom Component for rendering the logo.</p>
+<!-- @@@logoDelegate -->
+<!-- $$$router -->
+<h3 class="fn qml-member qml-property" translate="no" id="router-prop"><span class="name">router</span> : <span class="type"><a href="qml-fluentui-controls-pagerouter.html" translate="no">PageRouter</a></span></h3>
+<p>The <a href="qml-fluentui-controls-pagerouter.html" translate="no">PageRouter</a> used for navigation within this <a href="qml-fluentui-controls-navigationview.html" translate="no">NavigationView</a>.</p>
+<!-- @@@router -->
+<!-- $$$routerView -->
+<h3 class="fn qml-member qml-property" translate="no" id="routerView-prop"><span class="name">routerView</span> : <span class="type"><a href="qml-fluentui-controls-pagerouterview.html" translate="no">PageRouterView</a></span></h3>
+<p>The <a href="qml-fluentui-controls-pagerouterview.html" translate="no">PageRouterView</a> that displays the routed pages.</p>
+<!-- @@@routerView -->
+<!-- $$$sideBarFooterView -->
+<h3 class="fn qml-member qml-property" translate="no" id="sideBarFooterView-prop"><span class="name">sideBarFooterView</span> : <span class="type">ListView</span></h3>
+<p>The ListView used for the footer sidebar items. Read-only.</p>
+<!-- @@@sideBarFooterView -->
+<!-- $$$sideBarShadow -->
+<h3 class="fn qml-member qml-property" translate="no" id="sideBarShadow-prop"><span class="name">sideBarShadow</span> : <span class="type">bool</span></h3>
+<p>Whether a shadow is displayed behind the sidebar. Defaults to <code translate="no">true</code>.</p>
+<!-- @@@sideBarShadow -->
+<!-- $$$sideBarView -->
+<h3 class="fn qml-member qml-property" translate="no" id="sideBarView-prop"><span class="name">sideBarView</span> : <span class="type">ListView</span></h3>
+<p>The ListView used for the primary sidebar items. Read-only.</p>
+<!-- @@@sideBarView -->
+<!-- $$$sideBarWidth -->
+<h3 class="fn qml-member qml-property" translate="no" id="sideBarWidth-prop"><span class="name">sideBarWidth</span> : <span class="type">int</span></h3>
+<p>The width of the sidebar when fully open. Defaults to 320 pixels.</p>
+<!-- @@@sideBarWidth -->
+<!-- $$$sideItemDelegate -->
+<h3 class="fn qml-member qml-property" translate="no" id="sideItemDelegate-prop"><span class="name">sideItemDelegate</span> : <span class="type">Component</span></h3>
+<p>A custom Component for rendering sidebar items.</p>
+<!-- @@@sideItemDelegate -->
+<!-- $$$sideItemHeight -->
+<h3 class="fn qml-member qml-property" translate="no" id="sideItemHeight-prop"><span class="name">sideItemHeight</span> : <span class="type">int</span></h3>
+<p>The height of each item in the sidebar. Defaults to 40 pixels.</p>
+<!-- @@@sideItemHeight -->
+<!-- $$$sidebar -->
+<h3 class="fn qml-member qml-property" translate="no" id="sidebar-prop"><span class="name">sidebar</span> : <span class="type">bool</span></h3>
+<p>Whether the sidebar is currently visible.</p>
+<!-- @@@sidebar -->
+<!-- $$$title -->
+<h3 class="fn qml-member qml-property" translate="no" id="title-prop"><span class="name">title</span> : <span class="type">string</span></h3>
+<p>The title text displayed in the app bar area.</p>
+<!-- @@@title -->
+<!-- $$$titleBarTopMargin -->
+<h3 class="fn qml-member qml-property" translate="no" id="titleBarTopMargin-prop"><span class="name">titleBarTopMargin</span> : <span class="type">int</span></h3>
+<p>The top margin for the title bar area. Defaults to 0. Can be set to accommodate system title bar areas on certain platforms.</p>
+<!-- @@@titleBarTopMargin -->
+<!-- $$$topBarHeight -->
+<h3 class="fn qml-member qml-property" translate="no" id="topBarHeight-prop"><span class="name">topBarHeight</span> : <span class="type">int</span></h3>
+<p>The height of the top navigation bar. Defaults to 50 pixels.</p>
+<!-- @@@topBarHeight -->
+<!-- $$$trailing -->
+<h3 class="fn qml-member qml-property" translate="no" id="trailing-prop"><span class="name">trailing</span> : <span class="type">Component</span></h3>
+<p>A custom Component displayed at the trailing edge of the app bar.</p>
+<!-- @@@trailing -->
+<!-- $$$trailingItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="trailingItem-prop"><span class="name">trailingItem</span> : <span class="type">Item</span></h3>
+<p>The instantiated item from the trailing Component. Read-only.</p>
+<!-- @@@trailingItem -->
+<h2>Signal Documentation</h2>
+<!-- $$$rightTap[overload1]$$$rightTapvar -->
+<h3 class="fn qml-member qml-method" translate="no" id="rightTap-signal"><span class="type">void</span> <span class="name">rightTap</span>(<span class="type">var</span> <i>item</i>)</h3>
+<p>Emitted when a navigation item is right-tapped. The <i translate="no">item</i> parameter contains the model data of the tapped item.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onRightTap</code>.</p>
+</div><!-- @@@rightTap -->
+<!-- $$$sourceItemsChanged[overload1]$$$sourceItemsChangedvar -->
+<h3 class="fn qml-member qml-method" translate="no" id="sourceItemsChanged-signal"><span class="type">void</span> <span class="name">sourceItemsChanged</span>(<span class="type">var</span> <i>sourceItems</i>)</h3>
+<p>Emitted when the source items collection changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onSourceItemsChanged</code>.</p>
+</div><!-- @@@sourceItemsChanged -->
+<!-- $$$tap[overload1]$$$tapvar -->
+<h3 class="fn qml-member qml-method" translate="no" id="tap-signal"><span class="type">void</span> <span class="name">tap</span>(<span class="type">var</span> <i>item</i>)</h3>
+<p>Emitted when a navigation item is tapped. The <i translate="no">item</i> parameter contains the model data of the tapped item.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTap</code>.</p>
+</div><!-- @@@tap -->
+<h2>Method Documentation</h2>
+<!-- $$$go[overload1]$$$gourlvar -->
+<h3 class="fn qml-member qml-method" translate="no" id="go-method"><span class="type">void</span> <span class="name">go</span>(<span class="type">url</span> <i>url</i>, <span class="type">var</span> <i>argument</i>)</h3>
+<p>Navigates to the specified <i translate="no">url</i> with an optional <i translate="no">argument</i> using the associated <a href="qml-fluentui-controls-pagerouter.html" translate="no">PageRouter</a>.</p>
+<!-- @@@go -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

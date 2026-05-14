@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- InfoBadge.qdoc -->
+  <meta name="description" content="A badge indicator that displays a count or a dot.">
+  <title>InfoBadge QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>InfoBadge</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+<li class="level2"><a href="#usage-example">Usage Example</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">InfoBadge QML Type</h1>
+<!-- $$$InfoBadge-brief -->
+<p>A badge indicator that displays a count or a dot. <a href="#details">More...</a></p>
+<!-- @@@InfoBadge -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-infobadge-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobadge.html#count-prop" translate="no">count</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobadge.html#dot-prop" translate="no">dot</a></b> : bool</li>
+</ul>
+<!-- $$$InfoBadge-description -->
+<h2 id="details">Detailed Description</h2>
+<p>InfoBadge provides a compact notification indicator typically attached to navigation items, icons, or buttons. It can show a numeric count to indicate the number of pending notifications or items, or a simple dot indicator when only a presence signal is needed.</p>
+<h2 id="usage-example">Usage Example</h2>
+<pre class="qml" translate="no">
+ import QtQuick
+ import FluentUI.Controls
+
+ InfoBadge {
+     count: 5
+ }
+
+ InfoBadge {
+     dot: true
+ }
+</pre>
+<!-- @@@InfoBadge -->
+<h2>Property Documentation</h2>
+<!-- $$$count -->
+<h3 class="fn qml-member qml-property" translate="no" id="count-prop"><span class="name">count</span> : <span class="type">int</span></h3>
+<p>The number displayed inside the badge. When set to 0, the badge is hidden. Values greater than 99 are displayed as &quot;99+&quot;.</p>
+<!-- @@@count -->
+<!-- $$$dot -->
+<h3 class="fn qml-member qml-property" translate="no" id="dot-prop"><span class="name">dot</span> : <span class="type">bool</span></h3>
+<p>Whether to show the badge as a simple dot indicator instead of a numeric count. Defaults to <code translate="no">false</code>. When <code translate="no">true</code>, the count value is ignored.</p>
+<!-- @@@dot -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- ContentDialog.qdoc -->
+  <meta name="description" content="A modal dialog with animated appearance.">
+  <title>ContentDialog QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>ContentDialog</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">ContentDialog QML Type</h1>
+<!-- $$$ContentDialog-brief -->
+<p>A modal dialog with animated appearance. <a href="#details">More...</a></p>
+<!-- @@@ContentDialog -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-contentdialog-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-contentdialog.html#contentItem-prop" translate="no">contentItem</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-contentdialog.html#footer-prop" translate="no">footer</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-contentdialog.html#modal-prop" translate="no">modal</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-contentdialog.html#standardButtons-prop" translate="no">standardButtons</a></b> : enumeration</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-contentdialog.html#title-prop" translate="no">title</a></b> : string</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-contentdialog.html#accepted-signal" translate="no">accepted</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-contentdialog.html#rejected-signal" translate="no">rejected</a></b>()</li>
+</ul>
+<!-- $$$ContentDialog-description -->
+<h2 id="details">Detailed Description</h2>
+<p>ContentDialog presents a modal overlay dialog with a title, custom content area, and a footer for action buttons. It animates into view and can be configured with standard button combinations or fully custom footer content.</p>
+<!-- @@@ContentDialog -->
+<h2>Property Documentation</h2>
+<!-- $$$contentItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="contentItem-prop"><span class="name">contentItem</span> : <span class="type">Item</span></h3>
+<p>The custom content item displayed in the body of the dialog.</p>
+<!-- @@@contentItem -->
+<!-- $$$footer -->
+<h3 class="fn qml-member qml-property" translate="no" id="footer-prop"><span class="name">footer</span> : <span class="type">Item</span></h3>
+<p>The custom footer item, typically containing action buttons.</p>
+<!-- @@@footer -->
+<!-- $$$modal -->
+<h3 class="fn qml-member qml-property" translate="no" id="modal-prop"><span class="name">modal</span> : <span class="type">bool</span></h3>
+<p>Whether the dialog blocks interaction with other windows. Defaults to <code translate="no">true</code>.</p>
+<!-- @@@modal -->
+<!-- $$$standardButtons -->
+<h3 class="fn qml-member qml-property" translate="no" id="standardButtons-prop"><span class="name">standardButtons</span> : <span class="type">enumeration</span></h3>
+<p>A combination of standard dialog buttons (e.g. Ok, Cancel, Yes, No).</p>
+<!-- @@@standardButtons -->
+<!-- $$$title -->
+<h3 class="fn qml-member qml-property" translate="no" id="title-prop"><span class="name">title</span> : <span class="type">string</span></h3>
+<p>The title text displayed in the dialog header.</p>
+<!-- @@@title -->
+<h2>Signal Documentation</h2>
+<!-- $$$accepted[overload1]$$$accepted -->
+<h3 class="fn qml-member qml-method" translate="no" id="accepted-signal"><span class="type">void</span> <span class="name">accepted</span>()</h3>
+<p>Emitted when the user accepts the dialog.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onAccepted</code>.</p>
+</div><!-- @@@accepted -->
+<!-- $$$rejected[overload1]$$$rejected -->
+<h3 class="fn qml-member qml-method" translate="no" id="rejected-signal"><span class="type">void</span> <span class="name">rejected</span>()</h3>
+<p>Emitted when the user rejects or dismisses the dialog.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onRejected</code>.</p>
+</div><!-- @@@rejected -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

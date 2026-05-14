@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- TreeDataGridModel.qdoc -->
+  <meta name="description" content="Tree model for hierarchical data in a DataGrid.">
+  <title>TreeDataGridModel QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-impl-qmlmodule.html" translate="no">FluentUI.impl</a></li>
+<li>TreeDataGridModel</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">TreeDataGridModel QML Type</h1>
+<!-- $$$TreeDataGridModel-brief -->
+<p>Tree model for hierarchical data in a <a href="qml-fluentui-controls-datagrid.html" translate="no">DataGrid</a>. <a href="#details">More...</a></p>
+<!-- @@@TreeDataGridModel -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.impl 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-impl-treedatagridmodel-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-treedatagridmodel.html#count-prop" translate="no">count</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-treedatagridmodel.html#displayData-prop" translate="no">displayData</a></b> : list</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-treedatagridmodel.html#sourceData-prop" translate="no">sourceData</a></b> : list</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-treedatagridmodel.html#countChanged-signal" translate="no">countChanged</a></b>()</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-treedatagridmodel.html#clear-method" translate="no">clear</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-treedatagridmodel.html#collapse-method" translate="no">collapse</a></b>(int <i>rowIndex</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-treedatagridmodel.html#expand-method" translate="no">expand</a></b>(int <i>rowIndex</i>)</li>
+<li class="fn" translate="no">var <b><a href="qml-fluentui-impl-treedatagridmodel.html#get-method" translate="no">get</a></b>(int <i>rowIndex</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-treedatagridmodel.html#selectRange-method" translate="no">selectRange</a></b>(var <i>selectionModel</i>, int <i>startRow</i>, int <i>endRow</i>)</li>
+</ul>
+<!-- $$$TreeDataGridModel-description -->
+<h2 id="details">Detailed Description</h2>
+<p>The <code translate="no">TreeDataGridModel</code> type provides a hierarchical tree data model for use with the <a href="qml-fluentui-controls-datagrid.html" translate="no">DataGrid</a> control. It supports expanding and collapsing tree nodes, and exposes flattened display data for rendering.</p>
+<!-- @@@TreeDataGridModel -->
+<h2>Property Documentation</h2>
+<!-- $$$count -->
+<h3 class="fn qml-member qml-property" translate="no" id="count-prop"><span class="name">count</span> : <span class="type">int</span></h3>
+<p>This read-only property holds the total number of visible (expanded) rows in the tree model.</p>
+<!-- @@@count -->
+<!-- $$$displayData -->
+<h3 class="fn qml-member qml-property" translate="no" id="displayData-prop"><span class="name">displayData</span> : <span class="type">list</span></h3>
+<p>This read-only property holds the flattened list of data rows currently visible in the tree, reflecting expand and collapse state.</p>
+<!-- @@@displayData -->
+<!-- $$$sourceData -->
+<h3 class="fn qml-member qml-property" translate="no" id="sourceData-prop"><span class="name">sourceData</span> : <span class="type">list</span></h3>
+<p>The source data list containing the root-level tree nodes.</p>
+<!-- @@@sourceData -->
+<h2>Signal Documentation</h2>
+<!-- $$$countChanged[overload1]$$$countChanged -->
+<h3 class="fn qml-member qml-method" translate="no" id="countChanged-signal"><span class="type">void</span> <span class="name">countChanged</span>()</h3>
+<p>Emitted when the number of visible rows in the tree model changes, typically due to expand or collapse operations.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onCountChanged</code>.</p>
+</div><!-- @@@countChanged -->
+<h2>Method Documentation</h2>
+<!-- $$$clear[overload1]$$$clear -->
+<h3 class="fn qml-member qml-method" translate="no" id="clear-method"><span class="type">void</span> <span class="name">clear</span>()</h3>
+<p>Removes all nodes from the tree model.</p>
+<!-- @@@clear -->
+<!-- $$$collapse[overload1]$$$collapseint -->
+<h3 class="fn qml-member qml-method" translate="no" id="collapse-method"><span class="type">void</span> <span class="name">collapse</span>(<span class="type">int</span> <i>rowIndex</i>)</h3>
+<p>Collapses the tree node at the specified visible <i translate="no">rowIndex</i>, hiding its children.</p>
+<!-- @@@collapse -->
+<!-- $$$expand[overload1]$$$expandint -->
+<h3 class="fn qml-member qml-method" translate="no" id="expand-method"><span class="type">void</span> <span class="name">expand</span>(<span class="type">int</span> <i>rowIndex</i>)</h3>
+<p>Expands the tree node at the specified visible <i translate="no">rowIndex</i>, revealing its children.</p>
+<!-- @@@expand -->
+<!-- $$$get[overload1]$$$getint -->
+<h3 class="fn qml-member qml-method" translate="no" id="get-method"><span class="type">var</span> <span class="name">get</span>(<span class="type">int</span> <i>rowIndex</i>)</h3>
+<p>Returns the data at the specified visible <i translate="no">rowIndex</i>.</p>
+<!-- @@@get -->
+<!-- $$$selectRange[overload1]$$$selectRangevarintint -->
+<h3 class="fn qml-member qml-method" translate="no" id="selectRange-method"><span class="type">void</span> <span class="name">selectRange</span>(<span class="type">var</span> <i>selectionModel</i>, <span class="type">int</span> <i>startRow</i>, <span class="type">int</span> <i>endRow</i>)</h3>
+<p>Selects the range of visible rows from <i translate="no">startRow</i> to <i translate="no">endRow</i> using the given <i translate="no">selectionModel</i>.</p>
+<!-- @@@selectRange -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

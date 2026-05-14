@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- Tumbler.qdoc -->
+  <meta name="description" content="A styled tumbler/picker wheel.">
+  <title>Tumbler QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-qmlmodule.html" translate="no">FluentUI</a></li>
+<li>Tumbler</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">Tumbler QML Type</h1>
+<!-- $$$Tumbler-brief -->
+<p>A styled tumbler/picker wheel. <a href="#details">More...</a></p>
+<!-- @@@Tumbler -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-tumbler-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-tumbler.html#accentColor-prop" translate="no">accentColor</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-tumbler.html#currentIndex-prop" translate="no">currentIndex</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-tumbler.html#delegate-prop" translate="no">delegate</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-tumbler.html#font-prop" translate="no">font</a></b> : font</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-tumbler.html#model-prop" translate="no">model</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-tumbler.html#visibleItemCount-prop" translate="no">visibleItemCount</a></b> : int</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-tumbler.html#currentIndexChanged-signal" translate="no">currentIndexChanged</a></b>()</li>
+</ul>
+<!-- $$$Tumbler-description -->
+<h2 id="details">Detailed Description</h2>
+<p>Tumbler presents a spinning wheel selection control commonly used for selecting values such as dates, times, or list items. Users flick or drag through the wheel to select from a set of options.</p>
+<!-- @@@Tumbler -->
+<h2>Property Documentation</h2>
+<!-- $$$accentColor -->
+<h3 class="fn qml-member qml-property" translate="no" id="accentColor-prop"><span class="name">accentColor</span> : <span class="type">var</span></h3>
+<p>The accent color used for the currently selected item highlight. Can be a <code translate="no">color</code>, <code translate="no">string</code>, or <code translate="no">Qt.rgba</code> value.</p>
+<!-- @@@accentColor -->
+<!-- $$$currentIndex -->
+<h3 class="fn qml-member qml-property" translate="no" id="currentIndex-prop"><span class="name">currentIndex</span> : <span class="type">int</span></h3>
+<p>The index of the currently selected item in the tumbler.</p>
+<!-- @@@currentIndex -->
+<!-- $$$delegate -->
+<h3 class="fn qml-member qml-property" translate="no" id="delegate-prop"><span class="name">delegate</span> : <span class="type">Component</span></h3>
+<p>The delegate component used to visually represent each item in the tumbler.</p>
+<!-- @@@delegate -->
+<!-- $$$font -->
+<h3 class="fn qml-member qml-property" translate="no" id="font-prop"><span class="name">font</span> : <span class="type">font</span></h3>
+<p>The font used for the tumbler item text.</p>
+<!-- @@@font -->
+<!-- $$$model -->
+<h3 class="fn qml-member qml-property" translate="no" id="model-prop"><span class="name">model</span> : <span class="type">var</span></h3>
+<p>The model providing the items to display in the tumbler. Can be a number (indicating the number of items), a <code translate="no">ListModel</code>, an array, or any other Qt-compatible model.</p>
+<!-- @@@model -->
+<!-- $$$visibleItemCount -->
+<h3 class="fn qml-member qml-property" translate="no" id="visibleItemCount-prop"><span class="name">visibleItemCount</span> : <span class="type">int</span></h3>
+<p>The number of items visible in the tumbler window at any given time. Should be an odd number for a symmetric appearance.</p>
+<!-- @@@visibleItemCount -->
+<h2>Signal Documentation</h2>
+<!-- $$$currentIndexChanged[overload1]$$$currentIndexChanged -->
+<h3 class="fn qml-member qml-method" translate="no" id="currentIndexChanged-signal"><span class="name">currentIndexChanged</span>()</h3>
+<p>Emitted when the <a href="qml-fluentui-tumbler.html#currentIndex-prop" translate="no">currentIndex</a> changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onCurrentIndexChanged</code>.</p>
+</div><!-- @@@currentIndexChanged -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

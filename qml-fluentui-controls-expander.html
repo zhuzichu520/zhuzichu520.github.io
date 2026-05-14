@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- Expander.qdoc -->
+  <meta name="description" content="A collapsible panel with animated content reveal.">
+  <title>Expander QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>Expander</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">Expander QML Type</h1>
+<!-- $$$Expander-brief -->
+<p>A collapsible panel with animated content reveal. <a href="#details">More...</a></p>
+<!-- @@@Expander -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-expander-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-expander.html#button-prop" translate="no">button</a></b> : AbstractButton</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-expander.html#content-prop" translate="no">content</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-expander.html#contentItem-prop" translate="no">contentItem</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-expander.html#expanded-prop" translate="no">expanded</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-expander.html#header-prop" translate="no">header</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-expander.html#headerItem-prop" translate="no">headerItem</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-expander.html#leading-prop" translate="no">leading</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-expander.html#leadingItem-prop" translate="no">leadingItem</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-expander.html#title-prop" translate="no">title</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-expander.html#trailing-prop" translate="no">trailing</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-expander.html#trailingItem-prop" translate="no">trailingItem</a></b> : Item</li>
+</ul>
+<!-- $$$Expander-description -->
+<h2 id="details">Detailed Description</h2>
+<p>Expander provides a header area that the user can click to toggle the visibility of associated content. The content area animates open and closed with a smooth transition. The header can be customized with leading and trailing components.</p>
+<!-- @@@Expander -->
+<h2>Property Documentation</h2>
+<!-- $$$button -->
+<h3 class="fn qml-member qml-property" translate="no" id="button-prop"><span class="name">button</span> : <span class="type">AbstractButton</span></h3>
+<p>The clickable button that toggles the expander state.</p>
+<!-- @@@button -->
+<!-- $$$content -->
+<h3 class="fn qml-member qml-property" translate="no" id="content-prop"><span class="name">content</span> : <span class="type">Component</span></h3>
+<p>A Component that creates the collapsible content area.</p>
+<!-- @@@content -->
+<!-- $$$contentItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="contentItem-prop"><span class="name">contentItem</span> : <span class="type">Item</span></h3>
+<p>The instantiated content item, or <code translate="no">null</code> if not yet created.</p>
+<!-- @@@contentItem -->
+<!-- $$$expanded -->
+<h3 class="fn qml-member qml-property" translate="no" id="expanded-prop"><span class="name">expanded</span> : <span class="type">bool</span></h3>
+<p>Whether the expander content is currently visible. Defaults to <code translate="no">false</code>.</p>
+<!-- @@@expanded -->
+<!-- $$$header -->
+<h3 class="fn qml-member qml-property" translate="no" id="header-prop"><span class="name">header</span> : <span class="type">Component</span></h3>
+<p>A Component that creates the custom header area. If set, this replaces the default header.</p>
+<!-- @@@header -->
+<!-- $$$headerItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="headerItem-prop"><span class="name">headerItem</span> : <span class="type">Item</span></h3>
+<p>The instantiated header item, or <code translate="no">null</code> if not yet created.</p>
+<!-- @@@headerItem -->
+<!-- $$$leading -->
+<h3 class="fn qml-member qml-property" translate="no" id="leading-prop"><span class="name">leading</span> : <span class="type">Component</span></h3>
+<p>A Component that creates content displayed at the leading edge of the header.</p>
+<!-- @@@leading -->
+<!-- $$$leadingItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="leadingItem-prop"><span class="name">leadingItem</span> : <span class="type">Item</span></h3>
+<p>The instantiated leading item, or <code translate="no">null</code> if not yet created.</p>
+<!-- @@@leadingItem -->
+<!-- $$$title -->
+<h3 class="fn qml-member qml-property" translate="no" id="title-prop"><span class="name">title</span> : <span class="type">string</span></h3>
+<p>The title text displayed in the expander header.</p>
+<!-- @@@title -->
+<!-- $$$trailing -->
+<h3 class="fn qml-member qml-property" translate="no" id="trailing-prop"><span class="name">trailing</span> : <span class="type">Component</span></h3>
+<p>A Component that creates content displayed at the trailing edge of the header.</p>
+<!-- @@@trailing -->
+<!-- $$$trailingItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="trailingItem-prop"><span class="name">trailingItem</span> : <span class="type">Item</span></h3>
+<p>The instantiated trailing item, or <code translate="no">null</code> if not yet created.</p>
+<!-- @@@trailingItem -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

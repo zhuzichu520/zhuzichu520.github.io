@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- InfoBar.qdoc -->
+  <meta name="description" content="A severity-colored notification bar for displaying messages.">
+  <title>InfoBar QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>InfoBar</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+<li class="level2"><a href="#usage-example">Usage Example</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">InfoBar QML Type</h1>
+<!-- $$$InfoBar-brief -->
+<p>A severity-colored notification bar for displaying messages. <a href="#details">More...</a></p>
+<!-- @@@InfoBar -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-infobar-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#action-prop" translate="no">action</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#bottomPadding-prop" translate="no">bottomPadding</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#closable-prop" translate="no">closable</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#iconVisible-prop" translate="no">iconVisible</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#leftPadding-prop" translate="no">leftPadding</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#message-prop" translate="no">message</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#messageItem-prop" translate="no">messageItem</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#messageMaximumWidth-prop" translate="no">messageMaximumWidth</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#onClickCloseListener-prop" translate="no">onClickCloseListener</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#rightPadding-prop" translate="no">rightPadding</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#severity-prop" translate="no">severity</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#title-prop" translate="no">title</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#titleItem-prop" translate="no">titleItem</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobar.html#topPadding-prop" translate="no">topPadding</a></b> : int</li>
+</ul>
+<!-- $$$InfoBar-description -->
+<h2 id="details">Detailed Description</h2>
+<p>InfoBar displays contextual messages with a color-coded severity indicator. It supports customizable title, message, action buttons, and can be dismissed by the user. The severity level determines the background color and icon.</p>
+<h2 id="usage-example">Usage Example</h2>
+<pre class="qml" translate="no">
+ import QtQuick
+ import FluentUI.Controls
+
+ <span class="type"><a href="qml-fluentui-controls-infobar.html" translate="no">InfoBar</a></span> {
+     <span class="name">title</span>: <span class="string">&quot;Update available&quot;</span>
+     <span class="name">message</span>: <span class="string">&quot;A new version is ready to install.&quot;</span>
+     <span class="name">severity</span>: <span class="name">InfoBarType</span>.<span class="name">Info</span>
+     <span class="name">closable</span>: <span class="number">true</span>
+ }
+</pre>
+<!-- @@@InfoBar -->
+<h2>Property Documentation</h2>
+<!-- $$$action -->
+<h3 class="fn qml-member qml-property" translate="no" id="action-prop"><span class="name">action</span> : <span class="type">Component</span></h3>
+<p>An optional Component that provides action buttons displayed at the end of the <a href="qml-fluentui-controls-infobar.html" translate="no">InfoBar</a>. This can be used to add &quot;Undo&quot;, &quot;Retry&quot;, or other contextual actions.</p>
+<!-- @@@action -->
+<!-- $$$bottomPadding -->
+<h3 class="fn qml-member qml-property" translate="no" id="bottomPadding-prop"><span class="name">bottomPadding</span> : <span class="type">int</span></h3>
+<p>The padding below the content area. Defaults to 12.</p>
+<!-- @@@bottomPadding -->
+<!-- $$$closable -->
+<h3 class="fn qml-member qml-property" translate="no" id="closable-prop"><span class="name">closable</span> : <span class="type">bool</span></h3>
+<p>Whether the <a href="qml-fluentui-controls-infobar.html" translate="no">InfoBar</a> displays a close button. Defaults to <code translate="no">true</code>. When set to <code translate="no">false</code>, the user cannot dismiss the <a href="qml-fluentui-controls-infobar.html" translate="no">InfoBar</a> interactively.</p>
+<!-- @@@closable -->
+<!-- $$$iconVisible -->
+<h3 class="fn qml-member qml-property" translate="no" id="iconVisible-prop"><span class="name">iconVisible</span> : <span class="type">bool</span></h3>
+<p>Whether the severity icon is shown. Defaults to <code translate="no">true</code>.</p>
+<!-- @@@iconVisible -->
+<!-- $$$leftPadding -->
+<h3 class="fn qml-member qml-property" translate="no" id="leftPadding-prop"><span class="name">leftPadding</span> : <span class="type">int</span></h3>
+<p>The padding to the left of the content area. Defaults to 12.</p>
+<!-- @@@leftPadding -->
+<!-- $$$message -->
+<h3 class="fn qml-member qml-property" translate="no" id="message-prop"><span class="name">message</span> : <span class="type">string</span></h3>
+<p>The detailed message text displayed below the title.</p>
+<!-- @@@message -->
+<!-- $$$messageItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="messageItem-prop"><span class="name">messageItem</span> : <span class="type">Component</span></h3>
+<p>A custom Component replacing the default message label.</p>
+<!-- @@@messageItem -->
+<!-- $$$messageMaximumWidth -->
+<h3 class="fn qml-member qml-property" translate="no" id="messageMaximumWidth-prop"><span class="name">messageMaximumWidth</span> : <span class="type">int</span></h3>
+<p>The maximum width of the message text area in pixels. Defaults to 520.</p>
+<!-- @@@messageMaximumWidth -->
+<!-- $$$onClickCloseListener -->
+<h3 class="fn qml-member qml-property" translate="no" id="onClickCloseListener-prop"><span class="name">onClickCloseListener</span> : <span class="type">var</span></h3>
+<p>A callback function invoked when the close button is clicked.</p>
+<!-- @@@onClickCloseListener -->
+<!-- $$$rightPadding -->
+<h3 class="fn qml-member qml-property" translate="no" id="rightPadding-prop"><span class="name">rightPadding</span> : <span class="type">int</span></h3>
+<p>The padding to the right of the content area. Defaults to 12.</p>
+<!-- @@@rightPadding -->
+<!-- $$$severity -->
+<h3 class="fn qml-member qml-property" translate="no" id="severity-prop"><span class="name">severity</span> : <span class="type">int</span></h3>
+<p>The severity level of the notification. Defaults to <code translate="no">InfoBarType.Info</code>. Other possible values include <code translate="no">InfoBarType.Success</code>, <code translate="no">InfoBarType.Warning</code>, and <code translate="no">InfoBarType.Error</code>, each applying a distinct color scheme.</p>
+<!-- @@@severity -->
+<!-- $$$title -->
+<h3 class="fn qml-member qml-property" translate="no" id="title-prop"><span class="name">title</span> : <span class="type">string</span></h3>
+<p>The title text displayed at the top of the <a href="qml-fluentui-controls-infobar.html" translate="no">InfoBar</a>.</p>
+<!-- @@@title -->
+<!-- $$$titleItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="titleItem-prop"><span class="name">titleItem</span> : <span class="type">Component</span></h3>
+<p>A custom Component replacing the default title label.</p>
+<!-- @@@titleItem -->
+<!-- $$$topPadding -->
+<h3 class="fn qml-member qml-property" translate="no" id="topPadding-prop"><span class="name">topPadding</span> : <span class="type">int</span></h3>
+<p>The padding above the content area. Defaults to 12.</p>
+<!-- @@@topPadding -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

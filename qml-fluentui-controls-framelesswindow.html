@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- FramelessWindow.qdoc -->
+  <meta name="description" content="A frameless application window with Mica or Acrylic background.">
+  <title>FramelessWindow QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>FramelessWindow</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">FramelessWindow QML Type</h1>
+<!-- $$$FramelessWindow-brief -->
+<p>A frameless application window with Mica or Acrylic background. <a href="#details">More...</a></p>
+<!-- @@@FramelessWindow -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-framelesswindow-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-framelesswindow.html#appBar-prop" translate="no">appBar</a></b> : AppBar</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-framelesswindow.html#autoDestroy-prop" translate="no">autoDestroy</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-framelesswindow.html#background-prop" translate="no">background</a></b> : Component</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-framelesswindow.html#containerItem-prop" translate="no">containerItem</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-framelesswindow.html#fitsAppBarWindows-prop" translate="no">fitsAppBarWindows</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-framelesswindow.html#fixSize-prop" translate="no">fixSize</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-framelesswindow.html#framelessHelper-prop" translate="no">framelessHelper</a></b> : Frameless</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-framelesswindow.html#initialItem-prop" translate="no">initialItem</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-framelesswindow.html#launchMode-prop" translate="no">launchMode</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-framelesswindow.html#title-prop" translate="no">title</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-framelesswindow.html#topmost-prop" translate="no">topmost</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-framelesswindow.html#windowEffect-prop" translate="no">windowEffect</a></b> : int</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-framelesswindow.html#init-signal" translate="no">init</a></b>(var <i>argument</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-framelesswindow.html#newInit-signal" translate="no">newInit</a></b>(var <i>argument</i>)</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-framelesswindow.html#setHitTestVisible-method" translate="no">setHitTestVisible</a></b>(<i>id</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-framelesswindow.html#showMaximized-method" translate="no">showMaximized</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-framelesswindow.html#showMinimized-method" translate="no">showMinimized</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-framelesswindow.html#showNormal-method" translate="no">showNormal</a></b>()</li>
+</ul>
+<!-- $$$FramelessWindow-description -->
+<h2 id="details">Detailed Description</h2>
+<p>FramelessWindow provides a fully customizable window without the standard operating system chrome. It supports Mica and Acrylic background effects, an integrated <a href="qml-fluentui-controls-appbar.html" translate="no">AppBar</a>, configurable launch modes, and size constraints. It is the primary top-level container for <a href="qml-fluentui-impl-fluentui.html" translate="no">FluentUI</a> applications.</p>
+<!-- @@@FramelessWindow -->
+<h2>Property Documentation</h2>
+<!-- $$$appBar -->
+<h3 class="fn qml-member qml-property" translate="no" id="appBar-prop"><span class="name">appBar</span> : <span class="type"><a href="qml-fluentui-controls-appbar.html" translate="no">AppBar</a></span></h3>
+<p>The <a href="qml-fluentui-controls-appbar.html" translate="no">AppBar</a> instance used as the window title bar.</p>
+<!-- @@@appBar -->
+<!-- $$$autoDestroy -->
+<h3 class="fn qml-member qml-property" translate="no" id="autoDestroy-prop"><span class="name">autoDestroy</span> : <span class="type">bool</span></h3>
+<p>Whether the window is automatically destroyed when closed. Defaults to <code translate="no">true</code>.</p>
+<!-- @@@autoDestroy -->
+<!-- $$$background -->
+<h3 class="fn qml-member qml-property" translate="no" id="background-prop"><span class="name">background</span> : <span class="type">Component</span></h3>
+<p>A Component that creates the window background visual.</p>
+<!-- @@@background -->
+<!-- $$$containerItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="containerItem-prop"><span class="name">containerItem</span> : <span class="type">Item</span></h3>
+<p>The root container item for the window content.</p>
+<!-- @@@containerItem -->
+<!-- $$$fitsAppBarWindows -->
+<h3 class="fn qml-member qml-property" translate="no" id="fitsAppBarWindows-prop"><span class="name">fitsAppBarWindows</span> : <span class="type">bool</span></h3>
+<p>Whether the window layout accounts for the <a href="qml-fluentui-controls-appbar.html" translate="no">AppBar</a> area to avoid content overlap.</p>
+<!-- @@@fitsAppBarWindows -->
+<!-- $$$fixSize -->
+<h3 class="fn qml-member qml-property" translate="no" id="fixSize-prop"><span class="name">fixSize</span> : <span class="type">bool</span></h3>
+<p>Whether the window size is fixed and cannot be resized by the user.</p>
+<!-- @@@fixSize -->
+<!-- $$$framelessHelper -->
+<h3 class="fn qml-member qml-property" translate="no" id="framelessHelper-prop"><span class="name">framelessHelper</span> : <span class="type"><a href="qml-fluentui-impl-frameless.html" translate="no">Frameless</a></span></h3>
+<p>The native frameless helper object that manages window chrome and hit testing.</p>
+<!-- @@@framelessHelper -->
+<!-- $$$initialItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="initialItem-prop"><span class="name">initialItem</span> : <span class="type">var</span></h3>
+<p>The QML component or URL to load as the initial content of the window.</p>
+<!-- @@@initialItem -->
+<!-- $$$launchMode -->
+<h3 class="fn qml-member qml-property" translate="no" id="launchMode-prop"><span class="name">launchMode</span> : <span class="type">int</span></h3>
+<p>The launch mode for the window. Can be used to control single-instance or multi-instance behavior.</p>
+<!-- @@@launchMode -->
+<!-- $$$title -->
+<h3 class="fn qml-member qml-property" translate="no" id="title-prop"><span class="name">title</span> : <span class="type">string</span></h3>
+<p>The window title text.</p>
+<!-- @@@title -->
+<!-- $$$topmost -->
+<h3 class="fn qml-member qml-property" translate="no" id="topmost-prop"><span class="name">topmost</span> : <span class="type">bool</span></h3>
+<p>Whether the window always stays on top of other windows.</p>
+<!-- @@@topmost -->
+<!-- $$$windowEffect -->
+<h3 class="fn qml-member qml-property" translate="no" id="windowEffect-prop"><span class="name">windowEffect</span> : <span class="type">int</span></h3>
+<p>The type of background window effect. Can be Mica, Acrylic, or none.</p>
+<!-- @@@windowEffect -->
+<h2>Signal Documentation</h2>
+<!-- $$$init[overload1]$$$initvar -->
+<h3 class="fn qml-member qml-method" translate="no" id="init-signal"><span class="type">void</span> <span class="name">init</span>(<span class="type">var</span> <i>argument</i>)</h3>
+<p>Emitted when the window is initialized with a launch <i translate="no">argument</i>.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onInit</code>.</p>
+</div><!-- @@@init -->
+<!-- $$$newInit[overload1]$$$newInitvar -->
+<h3 class="fn qml-member qml-method" translate="no" id="newInit-signal"><span class="type">void</span> <span class="name">newInit</span>(<span class="type">var</span> <i>argument</i>)</h3>
+<p>Emitted when the window receives a new launch <i translate="no">argument</i> after it has already been initialized.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onNewInit</code>.</p>
+</div><!-- @@@newInit -->
+<h2>Method Documentation</h2>
+<!-- $$$setHitTestVisible[overload1]$$$setHitTestVisible -->
+<h3 class="fn qml-member qml-method" translate="no" id="setHitTestVisible-method"><span class="type">void</span> <span class="name">setHitTestVisible</span>(<i>id</i>)</h3>
+<p>Registers the item with the given <i translate="no">id</i> as a hit-test visible area, allowing it to receive mouse events even in the non-client window region.</p>
+<!-- @@@setHitTestVisible -->
+<!-- $$$showMaximized[overload1]$$$showMaximized -->
+<h3 class="fn qml-member qml-method" translate="no" id="showMaximized-method"><span class="type">void</span> <span class="name">showMaximized</span>()</h3>
+<p>Maximizes the window.</p>
+<!-- @@@showMaximized -->
+<!-- $$$showMinimized[overload1]$$$showMinimized -->
+<h3 class="fn qml-member qml-method" translate="no" id="showMinimized-method"><span class="type">void</span> <span class="name">showMinimized</span>()</h3>
+<p>Minimizes the window.</p>
+<!-- @@@showMinimized -->
+<!-- $$$showNormal[overload1]$$$showNormal -->
+<h3 class="fn qml-member qml-method" translate="no" id="showNormal-method"><span class="type">void</span> <span class="name">showNormal</span>()</h3>
+<p>Restores the window to its normal size.</p>
+<!-- @@@showNormal -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

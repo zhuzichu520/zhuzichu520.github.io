@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- TabView.qdoc -->
+  <meta name="description" content="A tabbed document interface.">
+  <title>TabView QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>TabView</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">TabView QML Type</h1>
+<!-- $$$TabView-brief -->
+<p>A tabbed document interface. <a href="#details">More...</a></p>
+<!-- @@@TabView -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-tabview-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tabview.html#addButtonVisibility-prop" translate="no">addButtonVisibility</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tabview.html#closeButtonVisibility-prop" translate="no">closeButtonVisibility</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tabview.html#itemWidth-prop" translate="no">itemWidth</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-tabview.html#tabWidthBehavior-prop" translate="no">tabWidthBehavior</a></b> : int</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-tabview.html#newPressed-signal" translate="no">newPressed</a></b>()</li>
+</ul>
+<!-- $$$TabView-description -->
+<h2 id="details">Detailed Description</h2>
+<p>TabView provides a tabbed interface for managing multiple documents or panels. It supports configurable tab width behavior, close button visibility, and an add tab button.</p>
+<!-- @@@TabView -->
+<h2>Property Documentation</h2>
+<!-- $$$addButtonVisibility -->
+<h3 class="fn qml-member qml-property" translate="no" id="addButtonVisibility-prop"><span class="name">addButtonVisibility</span> : <span class="type">bool</span></h3>
+<p>Whether the add new tab button is visible. Defaults to <code translate="no">true</code>.</p>
+<!-- @@@addButtonVisibility -->
+<!-- $$$closeButtonVisibility -->
+<h3 class="fn qml-member qml-property" translate="no" id="closeButtonVisibility-prop"><span class="name">closeButtonVisibility</span> : <span class="type">int</span></h3>
+<p>Controls when the close button appears on tabs. Defaults to <code translate="no">TabViewType.Always</code>. Other options include <code translate="no">TabViewType.OnHover</code> and <code translate="no">TabViewType.Never</code>.</p>
+<!-- @@@closeButtonVisibility -->
+<!-- $$$itemWidth -->
+<h3 class="fn qml-member qml-property" translate="no" id="itemWidth-prop"><span class="name">itemWidth</span> : <span class="type">int</span></h3>
+<p>The fixed width of each tab item in pixels. Defaults to <code translate="no">146</code>.</p>
+<!-- @@@itemWidth -->
+<!-- $$$tabWidthBehavior -->
+<h3 class="fn qml-member qml-property" translate="no" id="tabWidthBehavior-prop"><span class="name">tabWidthBehavior</span> : <span class="type">int</span></h3>
+<p>Controls how tab widths are calculated. Defaults to <code translate="no">TabViewType.Equal</code>. Can be set to other values such as <code translate="no">TabViewType.SizeToContent</code> for tabs that shrink to fit their content.</p>
+<!-- @@@tabWidthBehavior -->
+<h2>Signal Documentation</h2>
+<!-- $$$newPressed[overload1]$$$newPressed -->
+<h3 class="fn qml-member qml-method" translate="no" id="newPressed-signal"><span class="type">void</span> <span class="name">newPressed</span>()</h3>
+<p>Emitted when the add tab button is clicked by the user.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onNewPressed</code>.</p>
+</div><!-- @@@newPressed -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

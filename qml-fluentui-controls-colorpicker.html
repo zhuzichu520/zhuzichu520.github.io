@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- ColorPicker.qdoc -->
+  <meta name="description" content="A full-featured color picker with canvas and eyedropper.">
+  <title>ColorPicker QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>ColorPicker</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">ColorPicker QML Type</h1>
+<!-- $$$ColorPicker-brief -->
+<p>A full-featured color picker with canvas and eyedropper. <a href="#details">More...</a></p>
+<!-- @@@ColorPicker -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-colorpicker-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-colorpicker.html#blueText-prop" translate="no">blueText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-colorpicker.html#cancelText-prop" translate="no">cancelText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-colorpicker.html#colorHandleRadius-prop" translate="no">colorHandleRadius</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-colorpicker.html#current-prop" translate="no">current</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-colorpicker.html#editText-prop" translate="no">editText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-colorpicker.html#greenText-prop" translate="no">greenText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-colorpicker.html#okText-prop" translate="no">okText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-colorpicker.html#opacityText-prop" translate="no">opacityText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-colorpicker.html#redText-prop" translate="no">redText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-colorpicker.html#titleText-prop" translate="no">titleText</a></b> : string</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-colorpicker.html#accepted-signal" translate="no">accepted</a></b>()</li>
+</ul>
+<!-- $$$ColorPicker-description -->
+<h2 id="details">Detailed Description</h2>
+<p>ColorPicker provides an interactive color selection interface with a color canvas, hue/saturation sliders, and an eyedropper tool. It supports opacity and fine-grained editing of RGBA components. All UI text labels are customizable for localization.</p>
+<!-- @@@ColorPicker -->
+<h2>Property Documentation</h2>
+<!-- $$$blueText -->
+<h3 class="fn qml-member qml-property" translate="no" id="blueText-prop"><span class="name">blueText</span> : <span class="type">string</span></h3>
+<p>The label text for the blue component field.</p>
+<!-- @@@blueText -->
+<!-- $$$cancelText -->
+<h3 class="fn qml-member qml-property" translate="no" id="cancelText-prop"><span class="name">cancelText</span> : <span class="type">string</span></h3>
+<p>The text for the cancel button.</p>
+<!-- @@@cancelText -->
+<!-- $$$colorHandleRadius -->
+<h3 class="fn qml-member qml-property" translate="no" id="colorHandleRadius-prop"><span class="name">colorHandleRadius</span> : <span class="type">int</span></h3>
+<p>The radius of the color selection handle on the canvas. Defaults to <code translate="no">8</code>.</p>
+<!-- @@@colorHandleRadius -->
+<!-- $$$current -->
+<h3 class="fn qml-member qml-property" translate="no" id="current-prop"><span class="name">current</span> : <span class="type">color</span></h3>
+<p>The currently selected color.</p>
+<!-- @@@current -->
+<!-- $$$editText -->
+<h3 class="fn qml-member qml-property" translate="no" id="editText-prop"><span class="name">editText</span> : <span class="type">string</span></h3>
+<p>The text for the color hex edit field label.</p>
+<!-- @@@editText -->
+<!-- $$$greenText -->
+<h3 class="fn qml-member qml-property" translate="no" id="greenText-prop"><span class="name">greenText</span> : <span class="type">string</span></h3>
+<p>The label text for the green component field.</p>
+<!-- @@@greenText -->
+<!-- $$$okText -->
+<h3 class="fn qml-member qml-property" translate="no" id="okText-prop"><span class="name">okText</span> : <span class="type">string</span></h3>
+<p>The text for the OK button.</p>
+<!-- @@@okText -->
+<!-- $$$opacityText -->
+<h3 class="fn qml-member qml-property" translate="no" id="opacityText-prop"><span class="name">opacityText</span> : <span class="type">string</span></h3>
+<p>The label text for the opacity field.</p>
+<!-- @@@opacityText -->
+<!-- $$$redText -->
+<h3 class="fn qml-member qml-property" translate="no" id="redText-prop"><span class="name">redText</span> : <span class="type">string</span></h3>
+<p>The label text for the red component field.</p>
+<!-- @@@redText -->
+<!-- $$$titleText -->
+<h3 class="fn qml-member qml-property" translate="no" id="titleText-prop"><span class="name">titleText</span> : <span class="type">string</span></h3>
+<p>The title text shown in the color picker header.</p>
+<!-- @@@titleText -->
+<h2>Signal Documentation</h2>
+<!-- $$$accepted[overload1]$$$accepted -->
+<h3 class="fn qml-member qml-method" translate="no" id="accepted-signal"><span class="type">void</span> <span class="name">accepted</span>()</h3>
+<p>Emitted when the user confirms the selected color.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onAccepted</code>.</p>
+</div><!-- @@@accepted -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

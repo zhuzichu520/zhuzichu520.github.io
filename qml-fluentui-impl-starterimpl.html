@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- StarterImpl.qdoc -->
+  <meta name="description" content="Single-instance application support backend.">
+  <title>StarterImpl QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-impl-qmlmodule.html" translate="no">FluentUI.impl</a></li>
+<li>StarterImpl</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">StarterImpl QML Type</h1>
+<!-- $$$StarterImpl-brief -->
+<p>Single-instance application support backend. <a href="#details">More...</a></p>
+<!-- @@@StarterImpl -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.impl 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-impl-starterimpl-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-starterimpl.html#handleDataChanged-signal" translate="no">handleDataChanged</a></b>(string <i>args</i>)</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">bool <b><a href="qml-fluentui-impl-starterimpl.html#checkApplication-method" translate="no">checkApplication</a></b>(string <i>appId</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-starterimpl.html#init-method" translate="no">init</a></b>(string <i>locale</i>)</li>
+</ul>
+<!-- $$$StarterImpl-description -->
+<h2 id="details">Detailed Description</h2>
+<p>The <code translate="no">StarterImpl</code> type provides the backend for enforcing single-instance application behavior. It checks whether another instance is already running and handles data communication between instances.</p>
+<!-- @@@StarterImpl -->
+<h2>Signal Documentation</h2>
+<!-- $$$handleDataChanged[overload1]$$$handleDataChangedstring -->
+<h3 class="fn qml-member qml-method" translate="no" id="handleDataChanged-signal"><span class="type">void</span> <span class="name">handleDataChanged</span>(<span class="type">string</span> <i>args</i>)</h3>
+<p>Emitted when data is received from another application instance, containing the command-line <i translate="no">args</i> passed to that instance.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onHandleDataChanged</code>.</p>
+</div><!-- @@@handleDataChanged -->
+<h2>Method Documentation</h2>
+<!-- $$$checkApplication[overload1]$$$checkApplicationstring -->
+<h3 class="fn qml-member qml-method" translate="no" id="checkApplication-method"><span class="type">bool</span> <span class="name">checkApplication</span>(<span class="type">string</span> <i>appId</i>)</h3>
+<p>Checks whether another instance of the application identified by <i translate="no">appId</i> is already running. Returns <code translate="no">true</code> if this is the first instance.</p>
+<!-- @@@checkApplication -->
+<!-- $$$init[overload1]$$$initstring -->
+<h3 class="fn qml-member qml-method" translate="no" id="init-method"><span class="type">void</span> <span class="name">init</span>(<span class="type">string</span> <i>locale</i>)</h3>
+<p>Initializes the starter with the given <i translate="no">locale</i> for application startup.</p>
+<p><b>See also </b><a href="qml-fluentui-impl-starterimpl.html#checkApplication-method" translate="no">checkApplication</a>().</p>
+<!-- @@@init -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

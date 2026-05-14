@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- PaneItemExpander.qdoc -->
+  <meta name="description" content="An expandable navigation item group.">
+  <title>PaneItemExpander QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>PaneItemExpander</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+<li class="level2"><a href="#usage-example">Usage Example</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">PaneItemExpander QML Type</h1>
+<!-- $$$PaneItemExpander-brief -->
+<p>An expandable navigation item group. <a href="#details">More...</a></p>
+<!-- @@@PaneItemExpander -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-paneitemexpander-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-paneitemexpander.html#children-prop" translate="no">children</a></b> : list</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-paneitemexpander.html#enabled-prop" translate="no">enabled</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-paneitemexpander.html#icon-prop" translate="no">icon</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-paneitemexpander.html#iconColor-prop" translate="no">iconColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-paneitemexpander.html#iconFamily-prop" translate="no">iconFamily</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-paneitemexpander.html#iconSpacing-prop" translate="no">iconSpacing</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-paneitemexpander.html#key-prop" translate="no">key</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-paneitemexpander.html#title-prop" translate="no">title</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-paneitemexpander.html#visible-prop" translate="no">visible</a></b> : bool</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-paneitemexpander.html#tap-signal" translate="no">tap</a></b>()</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-paneitemexpander.html#tap-method" translate="no">tap</a></b>()</li>
+</ul>
+<!-- $$$PaneItemExpander-description -->
+<h2 id="details">Detailed Description</h2>
+<p>PaneItemExpander represents a group of navigation items that can be expanded or collapsed. It displays a title and optional icon, and contains a list of child <a href="qml-fluentui-controls-paneitem.html" translate="no">PaneItem</a> objects that are shown when the expander is open.</p>
+<h2 id="usage-example">Usage Example</h2>
+<pre class="qml" translate="no">
+ import QtQuick
+ import FluentUI.Controls
+
+ <span class="type"><a href="qml-fluentui-controls-paneitemexpander.html" translate="no">PaneItemExpander</a></span> {
+     <span class="name">title</span>: <span class="string">&quot;Settings&quot;</span>
+     <span class="name">icon</span>: <span class="string">&quot;settings&quot;</span>
+     <span class="name">children</span>: [
+         <span class="type"><a href="qml-fluentui-controls-paneitem.html" translate="no">PaneItem</a></span> { <span class="name">title</span>: <span class="string">&quot;General&quot;</span>; <span class="name">key</span>: <span class="string">&quot;general&quot;</span> },
+         <span class="type"><a href="qml-fluentui-controls-paneitem.html" translate="no">PaneItem</a></span> { <span class="name">title</span>: <span class="string">&quot;Account&quot;</span>; <span class="name">key</span>: <span class="string">&quot;account&quot;</span> }
+     ]
+ }
+</pre>
+<!-- @@@PaneItemExpander -->
+<h2>Property Documentation</h2>
+<!-- $$$children -->
+<h3 class="fn qml-member qml-property" translate="no" id="children-prop"><span class="name">children</span> : <span class="type">list</span></h3>
+<p>The list of child navigation items displayed when the expander is open. Typically contains <a href="qml-fluentui-controls-paneitem.html" translate="no">PaneItem</a> objects.</p>
+<!-- @@@children -->
+<!-- $$$enabled -->
+<h3 class="fn qml-member qml-property" translate="no" id="enabled-prop"><span class="name">enabled</span> : <span class="type">bool</span></h3>
+<p>Whether the expander is interactive. Defaults to <code translate="no">true</code>. When <code translate="no">false</code>, the expander cannot be opened or tapped.</p>
+<!-- @@@enabled -->
+<!-- $$$icon -->
+<h3 class="fn qml-member qml-property" translate="no" id="icon-prop"><span class="name">icon</span> : <span class="type">var</span></h3>
+<p>The icon source for the expander item. Can be a string name or a URL.</p>
+<!-- @@@icon -->
+<!-- $$$iconColor -->
+<h3 class="fn qml-member qml-property" translate="no" id="iconColor-prop"><span class="name">iconColor</span> : <span class="type">color</span></h3>
+<p>The color of the item's icon.</p>
+<!-- @@@iconColor -->
+<!-- $$$iconFamily -->
+<h3 class="fn qml-member qml-property" translate="no" id="iconFamily-prop"><span class="name">iconFamily</span> : <span class="type">string</span></h3>
+<p>The icon font family used for the item's icon.</p>
+<!-- @@@iconFamily -->
+<!-- $$$iconSpacing -->
+<h3 class="fn qml-member qml-property" translate="no" id="iconSpacing-prop"><span class="name">iconSpacing</span> : <span class="type">int</span></h3>
+<p>The spacing between the icon and the title text.</p>
+<!-- @@@iconSpacing -->
+<!-- $$$key -->
+<h3 class="fn qml-member qml-property" translate="no" id="key-prop"><span class="name">key</span> : <span class="type">string</span></h3>
+<p>A unique string identifier for this expander item.</p>
+<!-- @@@key -->
+<!-- $$$title -->
+<h3 class="fn qml-member qml-property" translate="no" id="title-prop"><span class="name">title</span> : <span class="type">string</span></h3>
+<p>The display title of the expander item.</p>
+<!-- @@@title -->
+<!-- $$$visible -->
+<h3 class="fn qml-member qml-property" translate="no" id="visible-prop"><span class="name">visible</span> : <span class="type">bool</span></h3>
+<p>Whether the expander is visible in the navigation. Defaults to <code translate="no">true</code>.</p>
+<!-- @@@visible -->
+<h2>Signal Documentation</h2>
+<!-- $$$tap$$$tap -->
+<h3 class="fn qml-member qml-method" translate="no" id="tap-signal"><span class="type">void</span> <span class="name">tap</span>()</h3>
+<p>Emitted when the expander is tapped by the user or programmatically.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onTap</code>.</p>
+</div><!-- @@@tap -->
+<h2>Method Documentation</h2>
+<!-- $$$tap[overload1]$$$tap -->
+<h3 class="fn qml-member qml-method" translate="no" id="tap-method"><span class="type">void</span> <span class="name">tap</span>()</h3>
+<p>Programmatically triggers the tap action on this expander, toggling its expanded state.</p>
+<!-- @@@tap -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

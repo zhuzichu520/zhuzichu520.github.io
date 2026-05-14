@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- FluentUI.qdoc -->
+  <meta name="description" content="Attached property propagator for theme and visual settings.">
+  <title>FluentUI QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-impl-qmlmodule.html" translate="no">FluentUI.impl</a></li>
+<li>FluentUI</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">FluentUI QML Type</h1>
+<!-- $$$FluentUI-brief -->
+<p>Attached property propagator for theme and visual settings. <a href="#details">More...</a></p>
+<!-- @@@FluentUI -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.impl 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-impl-fluentui-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-fluentui.html#dark-prop" translate="no">dark</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-fluentui.html#highlightMoveDuration-prop" translate="no">highlightMoveDuration</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-fluentui.html#iconFamily-prop" translate="no">iconFamily</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-fluentui.html#minimumHeight-prop" translate="no">minimumHeight</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-fluentui.html#primaryColor-prop" translate="no">primaryColor</a></b> : QVariant</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-fluentui.html#radius-prop" translate="no">radius</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-fluentui.html#textColor-prop" translate="no">textColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-impl-fluentui.html#theme-prop" translate="no">theme</a></b> : var</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-fluentui.html#darkChanged-signal" translate="no">darkChanged</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-impl-fluentui.html#primaryColorChanged-signal" translate="no">primaryColorChanged</a></b>()</li>
+</ul>
+<!-- $$$FluentUI-description -->
+<h2 id="details">Detailed Description</h2>
+<p><b class="redFont"><code translate=\"no\">\qmlattached</code></b>FluentUI</p>
+<p>The <code translate="no">FluentUI</code> attached type propagates dark mode, primary color, corner radius, and other visual settings through the QML component tree. It is used as an attached property on any visual element, for example: <code translate="no">FluentUI.dark</code>, <code translate="no">FluentUI.primaryColor</code>.</p>
+<p>Children automatically inherit the values set on their parent, making it simple to apply a consistent theme across an entire window or section.</p>
+<!-- @@@FluentUI -->
+<h2>Property Documentation</h2>
+<!-- $$$dark -->
+<h3 class="fn qml-member qml-property" translate="no" id="dark-prop"><span class="name">dark</span> : <span class="type">bool</span></h3>
+<p>Whether dark mode is enabled for this element and its children.</p>
+<!-- @@@dark -->
+<!-- $$$highlightMoveDuration -->
+<h3 class="fn qml-member qml-property" translate="no" id="highlightMoveDuration-prop"><span class="name">highlightMoveDuration</span> : <span class="type">int</span> <code class="details extra" translate="no">[default: 167]</code></h3>
+<p>The duration in milliseconds for highlight transition animations.</p>
+<!-- @@@highlightMoveDuration -->
+<!-- $$$iconFamily -->
+<h3 class="fn qml-member qml-property" translate="no" id="iconFamily-prop"><span class="name">iconFamily</span> : <span class="type">string</span></h3>
+<p>The icon font family to use for <a href="qml-fluentui-impl-fluentui.html" translate="no">FluentUI</a> icons within this element's subtree.</p>
+<!-- @@@iconFamily -->
+<!-- $$$minimumHeight -->
+<h3 class="fn qml-member qml-property" translate="no" id="minimumHeight-prop"><span class="name">minimumHeight</span> : <span class="type">int</span> <code class="details extra" translate="no">[default: 400]</code></h3>
+<p>The minimum window height enforced when this attached property is used on a Window.</p>
+<!-- @@@minimumHeight -->
+<!-- $$$primaryColor -->
+<h3 class="fn qml-member qml-property" translate="no" id="primaryColor-prop"><span class="name">primaryColor</span> : <span class="type">QVariant</span></h3>
+<p>The primary accent color for this element and its children. The value can be a named color, a hex color code, or an integer index into the theme's palette.</p>
+<!-- @@@primaryColor -->
+<!-- $$$radius -->
+<h3 class="fn qml-member qml-property" translate="no" id="radius-prop"><span class="name">radius</span> : <span class="type">int</span></h3>
+<p>The default corner radius applied to controls within this element's subtree.</p>
+<!-- @@@radius -->
+<!-- $$$textColor -->
+<h3 class="fn qml-member qml-property" translate="no" id="textColor-prop"><span class="name">textColor</span> : <span class="type">color</span></h3>
+<p>The default text color for this element and its children.</p>
+<!-- @@@textColor -->
+<!-- $$$theme -->
+<h3 class="fn qml-member qml-property" translate="no" id="theme-prop"><span class="name">theme</span> : <span class="type">var</span></h3>
+<p>The theme object providing color tokens and styling constants for this element's subtree.</p>
+<!-- @@@theme -->
+<h2>Signal Documentation</h2>
+<!-- $$$darkChanged[overload1]$$$darkChanged -->
+<h3 class="fn qml-member qml-method" translate="no" id="darkChanged-signal"><span class="type">void</span> <span class="name">darkChanged</span>()</h3>
+<p>Emitted when the <code translate="no">dark</code> property changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onDarkChanged</code>.</p>
+</div><!-- @@@darkChanged -->
+<!-- $$$primaryColorChanged[overload1]$$$primaryColorChanged -->
+<h3 class="fn qml-member qml-method" translate="no" id="primaryColorChanged-signal"><span class="type">void</span> <span class="name">primaryColorChanged</span>()</h3>
+<p>Emitted when the <code translate="no">primaryColor</code> property changes.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onPrimaryColorChanged</code>.</p>
+</div><!-- @@@primaryColorChanged -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

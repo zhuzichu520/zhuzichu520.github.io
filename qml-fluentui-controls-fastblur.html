@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- FastBlur.qdoc -->
+  <meta name="description" content="A fast Gaussian blur shader effect.">
+  <title>FastBlur QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>FastBlur</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">FastBlur QML Type</h1>
+<!-- $$$FastBlur-brief -->
+<p>A fast Gaussian blur shader effect. <a href="#details">More...</a></p>
+<!-- @@@FastBlur -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-fastblur-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-fastblur.html#cached-prop" translate="no">cached</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-fastblur.html#radius-prop" translate="no">radius</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-fastblur.html#source-prop" translate="no">source</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-fastblur.html#transparentBorder-prop" translate="no">transparentBorder</a></b> : bool</li>
+</ul>
+<!-- $$$FastBlur-description -->
+<h2 id="details">Detailed Description</h2>
+<p>FastBlur applies a Gaussian blur to a source item using an optimized shader implementation. The blur radius is configurable, and the output can be cached for performance. A transparent border option prevents edge darkening.</p>
+<!-- @@@FastBlur -->
+<h2>Property Documentation</h2>
+<!-- $$$cached -->
+<h3 class="fn qml-member qml-property" translate="no" id="cached-prop"><span class="name">cached</span> : <span class="type">bool</span></h3>
+<p>Whether the blur result is cached. When <code translate="no">true</code>, the effect is rendered once and reused, improving performance for static content.</p>
+<!-- @@@cached -->
+<!-- $$$radius -->
+<h3 class="fn qml-member qml-property" translate="no" id="radius-prop"><span class="name">radius</span> : <span class="type">real</span></h3>
+<p>The blur radius. Higher values produce a stronger blur effect. Defaults to <code translate="no">0</code>.</p>
+<!-- @@@radius -->
+<!-- $$$source -->
+<h3 class="fn qml-member qml-property" translate="no" id="source-prop"><span class="name">source</span> : <span class="type">Item</span></h3>
+<p>The source item to blur.</p>
+<!-- @@@source -->
+<!-- $$$transparentBorder -->
+<h3 class="fn qml-member qml-property" translate="no" id="transparentBorder-prop"><span class="name">transparentBorder</span> : <span class="type">bool</span></h3>
+<p>Whether to preserve transparency at the edges of the blurred output. When <code translate="no">true</code>, the source is rendered with a transparent border to avoid edge darkening artifacts.</p>
+<!-- @@@transparentBorder -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

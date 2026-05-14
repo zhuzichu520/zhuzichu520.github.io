@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- TextArea.qdoc -->
+  <meta name="description" content="A styled multi-line text input area.">
+  <title>TextArea QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-qmlmodule.html" translate="no">FluentUI</a></li>
+<li>TextArea</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">TextArea QML Type</h1>
+<!-- $$$TextArea-brief -->
+<p>A styled multi-line text input area. <a href="#details">More...</a></p>
+<!-- @@@TextArea -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-textarea-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-textarea.html#cursorPosition-prop" translate="no">cursorPosition</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-textarea.html#font-prop" translate="no">font</a></b> : font</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-textarea.html#placeholderText-prop" translate="no">placeholderText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-textarea.html#placeholderTextColor-prop" translate="no">placeholderTextColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-textarea.html#readOnly-prop" translate="no">readOnly</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-textarea.html#selectByMouse-prop" translate="no">selectByMouse</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-textarea.html#selectedText-prop" translate="no">selectedText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-textarea.html#selectionEnd-prop" translate="no">selectionEnd</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-textarea.html#selectionStart-prop" translate="no">selectionStart</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-textarea.html#text-prop" translate="no">text</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-textarea.html#textDocument-prop" translate="no">textDocument</a></b> : TextDocument</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-textarea.html#wrapMode-prop" translate="no">wrapMode</a></b> : enumeration</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-textarea.html#copy-method" translate="no">copy</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-textarea.html#cut-method" translate="no">cut</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-textarea.html#insert-method" translate="no">insert</a></b>(int <i>cursorPosition</i>, string <i>text</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-textarea.html#paste-method" translate="no">paste</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-textarea.html#redo-method" translate="no">redo</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-textarea.html#remove-method" translate="no">remove</a></b>(int <i>cursorPosition</i>, int <i>length</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-textarea.html#selectAll-method" translate="no">selectAll</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-textarea.html#selectLine-method" translate="no">selectLine</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-textarea.html#selectWord-method" translate="no">selectWord</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-textarea.html#undo-method" translate="no">undo</a></b>()</li>
+</ul>
+<!-- $$$TextArea-description -->
+<h2 id="details">Detailed Description</h2>
+<p>TextArea provides a multi-line text editing region with Fluent Design styling. It supports placeholder text, selection, cursor navigation, undo/redo, and clipboard operations.</p>
+<!-- @@@TextArea -->
+<h2>Property Documentation</h2>
+<!-- $$$cursorPosition -->
+<h3 class="fn qml-member qml-property" translate="no" id="cursorPosition-prop"><span class="name">cursorPosition</span> : <span class="type">int</span></h3>
+<p>The current cursor position within the text.</p>
+<!-- @@@cursorPosition -->
+<!-- $$$font -->
+<h3 class="fn qml-member qml-property" translate="no" id="font-prop"><span class="name">font</span> : <span class="type">font</span></h3>
+<p>The font used for the text content.</p>
+<!-- @@@font -->
+<!-- $$$placeholderText -->
+<h3 class="fn qml-member qml-property" translate="no" id="placeholderText-prop"><span class="name">placeholderText</span> : <span class="type">string</span></h3>
+<p>The placeholder text displayed when the text area is empty.</p>
+<!-- @@@placeholderText -->
+<!-- $$$placeholderTextColor -->
+<h3 class="fn qml-member qml-property" translate="no" id="placeholderTextColor-prop"><span class="name">placeholderTextColor</span> : <span class="type">color</span></h3>
+<p>The color of the placeholder text.</p>
+<!-- @@@placeholderTextColor -->
+<!-- $$$readOnly -->
+<h3 class="fn qml-member qml-property" translate="no" id="readOnly-prop"><span class="name">readOnly</span> : <span class="type">bool</span></h3>
+<p>Whether the text area is read-only. When <code translate="no">true</code>, the user cannot modify the text content.</p>
+<!-- @@@readOnly -->
+<!-- $$$selectByMouse -->
+<h3 class="fn qml-member qml-property" translate="no" id="selectByMouse-prop"><span class="name">selectByMouse</span> : <span class="type">bool</span></h3>
+<p>Whether text can be selected using the mouse.</p>
+<!-- @@@selectByMouse -->
+<!-- $$$selectedText -->
+<h3 class="fn qml-member qml-property" translate="no" id="selectedText-prop"><span class="name">selectedText</span> : <span class="type">string</span></h3>
+<p>The currently selected text.</p>
+<!-- @@@selectedText -->
+<!-- $$$selectionEnd -->
+<h3 class="fn qml-member qml-property" translate="no" id="selectionEnd-prop"><span class="name">selectionEnd</span> : <span class="type">int</span></h3>
+<p>The character position of the end of the text selection.</p>
+<!-- @@@selectionEnd -->
+<!-- $$$selectionStart -->
+<h3 class="fn qml-member qml-property" translate="no" id="selectionStart-prop"><span class="name">selectionStart</span> : <span class="type">int</span></h3>
+<p>The character position of the start of the text selection.</p>
+<!-- @@@selectionStart -->
+<!-- $$$text -->
+<h3 class="fn qml-member qml-property" translate="no" id="text-prop"><span class="name">text</span> : <span class="type">string</span></h3>
+<p>The text content of the text area.</p>
+<!-- @@@text -->
+<!-- $$$textDocument -->
+<h3 class="fn qml-member qml-property" translate="no" id="textDocument-prop"><span class="name">textDocument</span> : <span class="type">TextDocument</span></h3>
+<p>The QTextDocument associated with the text area, providing access to the underlying document model.</p>
+<!-- @@@textDocument -->
+<!-- $$$wrapMode -->
+<h3 class="fn qml-member qml-property" translate="no" id="wrapMode-prop"><span class="name">wrapMode</span> : <span class="type">enumeration</span></h3>
+<p>Controls how text wraps within the text area. Common values include <code translate="no">Text.NoWrap</code>, <code translate="no">Text.WordWrap</code>, and <code translate="no">Text.WrapAnywhere</code>.</p>
+<!-- @@@wrapMode -->
+<h2>Method Documentation</h2>
+<!-- $$$copy[overload1]$$$copy -->
+<h3 class="fn qml-member qml-method" translate="no" id="copy-method"><span class="type">void</span> <span class="name">copy</span>()</h3>
+<p>Copies the selected text to the clipboard.</p>
+<!-- @@@copy -->
+<!-- $$$cut[overload1]$$$cut -->
+<h3 class="fn qml-member qml-method" translate="no" id="cut-method"><span class="type">void</span> <span class="name">cut</span>()</h3>
+<p>Cuts the selected text to the clipboard.</p>
+<!-- @@@cut -->
+<!-- $$$insert[overload1]$$$insertintstring -->
+<h3 class="fn qml-member qml-method" translate="no" id="insert-method"><span class="type">void</span> <span class="name">insert</span>(<span class="type">int</span> <i>cursorPosition</i>, <span class="type">string</span> <i>text</i>)</h3>
+<p>Inserts <i translate="no">text</i> at the specified <i translate="no">cursorPosition</i>.</p>
+<!-- @@@insert -->
+<!-- $$$paste[overload1]$$$paste -->
+<h3 class="fn qml-member qml-method" translate="no" id="paste-method"><span class="type">void</span> <span class="name">paste</span>()</h3>
+<p>Pastes text from the clipboard at the current cursor position.</p>
+<!-- @@@paste -->
+<!-- $$$redo[overload1]$$$redo -->
+<h3 class="fn qml-member qml-method" translate="no" id="redo-method"><span class="type">void</span> <span class="name">redo</span>()</h3>
+<p>Reapplies the last undone editing operation.</p>
+<!-- @@@redo -->
+<!-- $$$remove[overload1]$$$removeintint -->
+<h3 class="fn qml-member qml-method" translate="no" id="remove-method"><span class="type">void</span> <span class="name">remove</span>(<span class="type">int</span> <i>cursorPosition</i>, <span class="type">int</span> <i>length</i>)</h3>
+<p>Removes <i translate="no">length</i> characters starting from <i translate="no">cursorPosition</i>.</p>
+<!-- @@@remove -->
+<!-- $$$selectAll[overload1]$$$selectAll -->
+<h3 class="fn qml-member qml-method" translate="no" id="selectAll-method"><span class="type">void</span> <span class="name">selectAll</span>()</h3>
+<p>Selects all text in the text area.</p>
+<!-- @@@selectAll -->
+<!-- $$$selectLine[overload1]$$$selectLine -->
+<h3 class="fn qml-member qml-method" translate="no" id="selectLine-method"><span class="type">void</span> <span class="name">selectLine</span>()</h3>
+<p>Selects the line at the current cursor position.</p>
+<!-- @@@selectLine -->
+<!-- $$$selectWord[overload1]$$$selectWord -->
+<h3 class="fn qml-member qml-method" translate="no" id="selectWord-method"><span class="type">void</span> <span class="name">selectWord</span>()</h3>
+<p>Selects the word at the current cursor position.</p>
+<!-- @@@selectWord -->
+<!-- $$$undo[overload1]$$$undo -->
+<h3 class="fn qml-member qml-method" translate="no" id="undo-method"><span class="type">void</span> <span class="name">undo</span>()</h3>
+<p>Reverts the last editing operation.</p>
+<!-- @@@undo -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

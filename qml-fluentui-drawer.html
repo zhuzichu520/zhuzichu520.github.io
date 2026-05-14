@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- Drawer.qdoc -->
+  <meta name="description" content="A styled slide-in drawer panel with Fluent Design theming.">
+  <title>Drawer QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-qmlmodule.html" translate="no">FluentUI</a></li>
+<li>Drawer</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+<li class="level2"><a href="#usage-example">Usage Example</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">Drawer QML Type</h1>
+<!-- $$$Drawer-brief -->
+<p>A styled slide-in drawer panel with Fluent Design theming. <a href="#details">More...</a></p>
+<!-- @@@Drawer -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-drawer-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-drawer.html#contentItem-prop" translate="no">contentItem</a></b> : Item</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-drawer.html#dimming-prop" translate="no">dimming</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-drawer.html#edge-prop" translate="no">edge</a></b> : enumeration</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-drawer.html#modal-prop" translate="no">modal</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-drawer.html#position-prop" translate="no">position</a></b> : real</li>
+</ul>
+<!-- $$$Drawer-description -->
+<h2 id="details">Detailed Description</h2>
+<p>Drawer is a QML component that extends <code translate="no">QtQuick.Controls.Drawer</code> with Fluent Design theme support. It provides a slide-in panel that can be opened from any edge of the window, with themed background, elevation shadow, and dimming overlay.</p>
+<h2 id="usage-example">Usage Example</h2>
+<pre class="qml" translate="no">
+ import QtQuick
+ import FluentUI
+
+ <span class="type"><a href="qml-fluentui-drawer.html" translate="no">Drawer</a></span> {
+     <span class="name">edge</span>: <span class="name">Qt</span>.<span class="name">LeftEdge</span>
+     <span class="name">width</span>: <span class="number">300</span>
+     <span class="name">height</span>: <span class="name">parent</span>.<span class="name">height</span>
+
+     <span class="type"><a href="qml-fluentui-label.html" translate="no">Label</a></span> {
+         <span class="name">text</span>: <span class="string">&quot;Drawer content&quot;</span>
+         <span class="name">anchors.centerIn</span>: <span class="name">parent</span>
+     }
+ }
+</pre>
+<p><b>See also </b>QtQuick.Controls.Drawer.</p>
+<!-- @@@Drawer -->
+<h2>Property Documentation</h2>
+<!-- $$$contentItem -->
+<h3 class="fn qml-member qml-property" translate="no" id="contentItem-prop"><span class="name">contentItem</span> : <span class="type">Item</span></h3>
+<p>The content item of the drawer. This property is inherited from <code translate="no">QtQuick.Controls.Drawer</code>.</p>
+<!-- @@@contentItem -->
+<!-- $$$dimming -->
+<h3 class="fn qml-member qml-property" translate="no" id="dimming-prop"><span class="name">dimming</span> : <span class="type">real</span></h3>
+<p>The opacity of the dimming overlay behind the drawer when open, ranging from <code translate="no">0.0</code> to <code translate="no">1.0</code>. The default value is theme-dependent.</p>
+<!-- @@@dimming -->
+<!-- $$$edge -->
+<h3 class="fn qml-member qml-property" translate="no" id="edge-prop"><span class="name">edge</span> : <span class="type">enumeration</span></h3>
+<p>The edge from which the drawer slides in. Can be <code translate="no">Qt.LeftEdge</code>, <code translate="no">Qt.RightEdge</code>, <code translate="no">Qt.TopEdge</code>, or <code translate="no">Qt.BottomEdge</code>. This property is inherited from <code translate="no">QtQuick.Controls.Drawer</code>.</p>
+<!-- @@@edge -->
+<!-- $$$modal -->
+<h3 class="fn qml-member qml-property" translate="no" id="modal-prop"><span class="name">modal</span> : <span class="type">bool</span></h3>
+<p>Whether the drawer is modal, blocking input to the underlying content when open. This property is inherited from <code translate="no">QtQuick.Controls.Drawer</code>.</p>
+<!-- @@@modal -->
+<!-- $$$position -->
+<h3 class="fn qml-member qml-property" translate="no" id="position-prop"><span class="name">position</span> : <span class="type">real</span></h3>
+<p>The current position of the drawer as a fraction of its full extent, ranging from <code translate="no">0.0</code> (closed) to <code translate="no">1.0</code> (open). This property is inherited from <code translate="no">QtQuick.Controls.Drawer</code>.</p>
+<!-- @@@position -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

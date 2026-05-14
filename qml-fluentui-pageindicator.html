@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- PageIndicator.qdoc -->
+  <meta name="description" content="A styled page indicator with a smooth pill-based active indicator.">
+  <title>PageIndicator QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-qmlmodule.html" translate="no">FluentUI</a></li>
+<li>PageIndicator</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+<li class="level2"><a href="#usage-example">Usage Example</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">PageIndicator QML Type</h1>
+<!-- $$$PageIndicator-brief -->
+<p>A styled page indicator with a smooth pill-based active indicator. <a href="#details">More...</a></p>
+<!-- @@@PageIndicator -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-pageindicator-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-pageindicator.html#count-prop" translate="no">count</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-pageindicator.html#currentIndex-prop" translate="no">currentIndex</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-pageindicator.html#interactive-prop" translate="no">interactive</a></b> : bool</li>
+</ul>
+<!-- $$$PageIndicator-description -->
+<h2 id="details">Detailed Description</h2>
+<p>PageIndicator is a QML component that extends <code translate="no">QtQuick.Controls.PageIndicator</code> with Fluent Design theme support. It displays a row of dots representing the current position within a page-based navigation. The active dot is indicated by a slightly larger pill that smoothly slides to the current index position, creating a caterpillar-like animation.</p>
+<h2 id="usage-example">Usage Example</h2>
+<pre class="qml" translate="no">
+ import QtQuick
+ import FluentUI
+
+ <span class="type"><a href="qml-fluentui-pageindicator.html" translate="no">PageIndicator</a></span> {
+     <span class="name">count</span>: <span class="number">5</span>
+     <span class="name">currentIndex</span>: <span class="name">swipeView</span>.<span class="name">currentIndex</span>
+     <span class="name">interactive</span>: <span class="number">true</span>
+ }
+</pre>
+<p><b>See also </b>QtQuick.Controls.PageIndicator.</p>
+<!-- @@@PageIndicator -->
+<h2>Property Documentation</h2>
+<!-- $$$count -->
+<h3 class="fn qml-member qml-property" translate="no" id="count-prop"><span class="name">count</span> : <span class="type">int</span></h3>
+<p>The number of dots (pages) displayed in the indicator. This property is inherited from <code translate="no">QtQuick.Controls.PageIndicator</code>.</p>
+<!-- @@@count -->
+<!-- $$$currentIndex -->
+<h3 class="fn qml-member qml-property" translate="no" id="currentIndex-prop"><span class="name">currentIndex</span> : <span class="type">int</span></h3>
+<p>The index of the currently active page. When this property changes, the indicator pill smoothly animates to the new position. This property is inherited from <code translate="no">QtQuick.Controls.PageIndicator</code>.</p>
+<!-- @@@currentIndex -->
+<!-- $$$interactive -->
+<h3 class="fn qml-member qml-property" translate="no" id="interactive-prop"><span class="name">interactive</span> : <span class="type">bool</span></h3>
+<p>Whether the indicator is interactive, allowing the user to click on dots to navigate. The default value is <code translate="no">false</code>. This property is inherited from <code translate="no">QtQuick.Controls.PageIndicator</code>.</p>
+<!-- @@@interactive -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- HyperlinkButton.qdoc -->
+  <meta name="description" content="A button styled as a hyperlink.">
+  <title>HyperlinkButton QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>HyperlinkButton</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+<li class="level2"><a href="#usage-example">Usage Example</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">HyperlinkButton QML Type</h1>
+<!-- $$$HyperlinkButton-brief -->
+<p>A button styled as a hyperlink. <a href="#details">More...</a></p>
+<!-- @@@HyperlinkButton -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-hyperlinkbutton-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-hyperlinkbutton.html#enabled-prop" translate="no">enabled</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-hyperlinkbutton.html#font-prop" translate="no">font</a></b> : font</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-hyperlinkbutton.html#icon-prop" translate="no">icon</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-hyperlinkbutton.html#text-prop" translate="no">text</a></b> : string</li>
+</ul>
+<!-- $$$HyperlinkButton-description -->
+<h2 id="details">Detailed Description</h2>
+<p>HyperlinkButton displays text that looks and behaves like a clickable hyperlink. It provides a minimal visual style with hover feedback, suitable for inline navigation or action triggers where a traditional button appearance is undesired.</p>
+<h2 id="usage-example">Usage Example</h2>
+<pre class="qml" translate="no">
+ import QtQuick
+ import FluentUI.Controls
+
+ <span class="type"><a href="qml-fluentui-controls-hyperlinkbutton.html" translate="no">HyperlinkButton</a></span> {
+     <span class="name">text</span>: <span class="string">&quot;Learn more&quot;</span>
+     <span class="name">onClicked</span>: <span class="name">console</span>.<span class="name">log</span>(<span class="string">&quot;Link clicked&quot;</span>)
+ }
+</pre>
+<!-- @@@HyperlinkButton -->
+<h2>Property Documentation</h2>
+<!-- $$$enabled -->
+<h3 class="fn qml-member qml-property" translate="no" id="enabled-prop"><span class="name">enabled</span> : <span class="type">bool</span></h3>
+<p>Whether the hyperlink button is interactive. When <code translate="no">false</code>, the button appears grayed out and does not respond to clicks.</p>
+<!-- @@@enabled -->
+<!-- $$$font -->
+<h3 class="fn qml-member qml-property" translate="no" id="font-prop"><span class="name">font</span> : <span class="type">font</span></h3>
+<p>The font used for the hyperlink text. Allows customization of the font family, size, weight, and other font properties.</p>
+<!-- @@@font -->
+<!-- $$$icon -->
+<h3 class="fn qml-member qml-property" translate="no" id="icon-prop"><span class="name">icon</span> : <span class="type">var</span></h3>
+<p>An optional icon to display alongside the hyperlink text. If set, the icon appears before the text.</p>
+<!-- @@@icon -->
+<!-- $$$text -->
+<h3 class="fn qml-member qml-property" translate="no" id="text-prop"><span class="name">text</span> : <span class="type">string</span></h3>
+<p>The text displayed as the hyperlink. This text appears styled with an underlined or highlighted appearance typical of hyperlinks.</p>
+<!-- @@@text -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

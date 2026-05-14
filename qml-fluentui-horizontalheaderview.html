@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- HorizontalHeaderView.qdoc -->
+  <meta name="description" content="A styled horizontal table header view.">
+  <title>HorizontalHeaderView QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-qmlmodule.html" translate="no">FluentUI</a></li>
+<li>HorizontalHeaderView</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+<li class="level2"><a href="#usage-example">Usage Example</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">HorizontalHeaderView QML Type</h1>
+<!-- $$$HorizontalHeaderView-brief -->
+<p>A styled horizontal table header view. <a href="#details">More...</a></p>
+<!-- @@@HorizontalHeaderView -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-horizontalheaderview-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-horizontalheaderview.html#columns-prop" translate="no">columns</a></b> : list</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-horizontalheaderview.html#model-prop" translate="no">model</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-horizontalheaderview.html#syncView-prop" translate="no">syncView</a></b> : TableView</li>
+</ul>
+<!-- $$$HorizontalHeaderView-description -->
+<h2 id="details">Detailed Description</h2>
+<p>HorizontalHeaderView is a QML component that extends <code translate="no">QtQuick.Controls.HorizontalHeaderView</code> with Fluent Design theme support. It provides a horizontal header for use with <code translate="no">TableView</code>, displaying column titles with themed styling and sort indicators.</p>
+<h2 id="usage-example">Usage Example</h2>
+<pre class="qml" translate="no">
+ import QtQuick
+ import FluentUI
+
+ <span class="type"><a href="qml-fluentui-horizontalheaderview.html" translate="no">HorizontalHeaderView</a></span> {
+     <span class="name">model</span>: [<span class="string">&quot;Name&quot;</span>, <span class="string">&quot;Age&quot;</span>, <span class="string">&quot;Email&quot;</span>]
+     <span class="name">syncView</span>: <span class="name">tableView</span>
+ }
+</pre>
+<p><b>See also </b>QtQuick.Controls.HorizontalHeaderView and TableView.</p>
+<!-- @@@HorizontalHeaderView -->
+<h2>Property Documentation</h2>
+<!-- $$$columns -->
+<h3 class="fn qml-member qml-property" translate="no" id="columns-prop"><span class="name">columns</span> : <span class="type">list</span></h3>
+<p>The list of column definitions for the header. This property is inherited from <code translate="no">QtQuick.Controls.HorizontalHeaderView</code>.</p>
+<!-- @@@columns -->
+<!-- $$$model -->
+<h3 class="fn qml-member qml-property" translate="no" id="model-prop"><span class="name">model</span> : <span class="type">var</span></h3>
+<p>The model providing the header labels. This property is inherited from <code translate="no">QtQuick.Controls.HorizontalHeaderView</code>.</p>
+<!-- @@@model -->
+<!-- $$$syncView -->
+<h3 class="fn qml-member qml-property" translate="no" id="syncView-prop"><span class="name">syncView</span> : <span class="type">TableView</span></h3>
+<p>The TableView that this header is synchronized with. Scrolling and column sizing are automatically coordinated. This property is inherited from <code translate="no">QtQuick.Controls.HorizontalHeaderView</code>.</p>
+<!-- @@@syncView -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

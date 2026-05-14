@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- InfoBarManager.qdoc -->
+  <meta name="description" content="Manages a stack of InfoBar notifications.">
+  <title>InfoBarManager QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>InfoBarManager</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+<li class="level2"><a href="#usage-example">Usage Example</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">InfoBarManager QML Type</h1>
+<!-- $$$InfoBarManager-brief -->
+<p>Manages a stack of <a href="qml-fluentui-controls-infobar.html" translate="no">InfoBar</a> notifications. <a href="#details">More...</a></p>
+<!-- @@@InfoBarManager -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-infobarmanager-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobarmanager.html#edge-prop" translate="no">edge</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobarmanager.html#isOverlay-prop" translate="no">isOverlay</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobarmanager.html#messageMaximumWidth-prop" translate="no">messageMaximumWidth</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobarmanager.html#offsetX-prop" translate="no">offsetX</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobarmanager.html#offsetY-prop" translate="no">offsetY</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobarmanager.html#spacing-prop" translate="no">spacing</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-infobarmanager.html#target-prop" translate="no">target</a></b> : var</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-infobarmanager.html#create-method" translate="no">create</a></b>(int <i>severity</i>, string <i>title</i>, int <i>duration</i>, string <i>message</i>, Component <i>action</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-infobarmanager.html#createCustom-method" translate="no">createCustom</a></b>(Component <i>component</i>, int <i>duration</i>)</li>
+</ul>
+<!-- $$$InfoBarManager-description -->
+<h2 id="details">Detailed Description</h2>
+<p>InfoBarManager is a non-visual component that manages the display and stacking of multiple <a href="qml-fluentui-controls-infobar.html" translate="no">InfoBar</a> notifications. It handles positioning, spacing, automatic dismissal, and overlay or in-place display modes. Notifications can be created programmatically with customizable severity, title, message, duration, and action content.</p>
+<h2 id="usage-example">Usage Example</h2>
+<pre class="qml" translate="no">
+ import QtQuick
+ import FluentUI.Controls
+
+ InfoBarManager {
+     id: manager
+     target: parent
+ }
+
+ Button {
+     onClicked: manager.create(
+         InfoBarType.Success,
+         &quot;Saved&quot;,
+         3000,
+         &quot;Your changes have been saved.&quot;
+     )
+ }
+</pre>
+<!-- @@@InfoBarManager -->
+<h2>Property Documentation</h2>
+<!-- $$$edge -->
+<h3 class="fn qml-member qml-property" translate="no" id="edge-prop"><span class="name">edge</span> : <span class="type">int</span></h3>
+<p>The edge of the target area where notifications stack. Defaults to <code translate="no">Qt.TopEdge</code>. Other options include <code translate="no">Qt.BottomEdge</code>.</p>
+<!-- @@@edge -->
+<!-- $$$isOverlay -->
+<h3 class="fn qml-member qml-property" translate="no" id="isOverlay-prop"><span class="name">isOverlay</span> : <span class="type">bool</span></h3>
+<p>Whether notifications are displayed as an overlay above the target content. Defaults to <code translate="no">false</code>.</p>
+<!-- @@@isOverlay -->
+<!-- $$$messageMaximumWidth -->
+<h3 class="fn qml-member qml-property" translate="no" id="messageMaximumWidth-prop"><span class="name">messageMaximumWidth</span> : <span class="type">int</span></h3>
+<p>The maximum width of each <a href="qml-fluentui-controls-infobar.html" translate="no">InfoBar</a>'s message area in pixels. Defaults to 520.</p>
+<!-- @@@messageMaximumWidth -->
+<!-- $$$offsetX -->
+<h3 class="fn qml-member qml-property" translate="no" id="offsetX-prop"><span class="name">offsetX</span> : <span class="type">int</span></h3>
+<p>The horizontal offset from the edge in pixels. Defaults to 20.</p>
+<!-- @@@offsetX -->
+<!-- $$$offsetY -->
+<h3 class="fn qml-member qml-property" translate="no" id="offsetY-prop"><span class="name">offsetY</span> : <span class="type">int</span></h3>
+<p>The vertical offset from the edge in pixels. Defaults to 50.</p>
+<!-- @@@offsetY -->
+<!-- $$$spacing -->
+<h3 class="fn qml-member qml-property" translate="no" id="spacing-prop"><span class="name">spacing</span> : <span class="type">int</span></h3>
+<p>The spacing between stacked <a href="qml-fluentui-controls-infobar.html" translate="no">InfoBar</a> notifications in pixels. Defaults to 20.</p>
+<!-- @@@spacing -->
+<!-- $$$target -->
+<h3 class="fn qml-member qml-property" translate="no" id="target-prop"><span class="name">target</span> : <span class="type">var</span></h3>
+<p>The parent Item within which <a href="qml-fluentui-controls-infobar.html" translate="no">InfoBar</a> notifications are displayed. Notifications are positioned relative to this target.</p>
+<!-- @@@target -->
+<h2>Method Documentation</h2>
+<!-- $$$create[overload1]$$$createintstringintstringComponent -->
+<h3 class="fn qml-member qml-method" translate="no" id="create-method"><span class="type">void</span> <span class="name">create</span>(<span class="type">int</span> <i>severity</i>, <span class="type">string</span> <i>title</i>, <span class="type">int</span> <i>duration</i>, <span class="type">string</span> <i>message</i>, <span class="type">Component</span> <i>action</i>)</h3>
+<p>Creates and displays an <a href="qml-fluentui-controls-infobar.html" translate="no">InfoBar</a> notification with the given parameters. The <i translate="no">duration</i> is in milliseconds; pass 0 for a notification that does not auto-dismiss.</p>
+<!-- @@@create -->
+<!-- $$$createCustom[overload1]$$$createCustomComponentint -->
+<h3 class="fn qml-member qml-method" translate="no" id="createCustom-method"><span class="type">void</span> <span class="name">createCustom</span>(<span class="type">Component</span> <i>component</i>, <span class="type">int</span> <i>duration</i>)</h3>
+<p>Creates a notification using a custom Component. The <i translate="no">duration</i> parameter controls auto-dismiss in milliseconds; pass 0 for no auto-dismiss.</p>
+<!-- @@@createCustom -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

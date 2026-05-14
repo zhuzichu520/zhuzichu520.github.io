@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- PageContext.qdoc -->
+  <meta name="description" content="A page-level context object for navigation.">
+  <title>PageContext QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-controls-qmlmodule.html" translate="no">FluentUI.Controls</a></li>
+<li>PageContext</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+<li class="level2"><a href="#usage-example">Usage Example</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">PageContext QML Type</h1>
+<!-- $$$PageContext-brief -->
+<p>A page-level context object for navigation. <a href="#details">More...</a></p>
+<!-- @@@PageContext -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-controls-pagecontext-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-pagecontext.html#argument-prop" translate="no">argument</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-controls-pagecontext.html#url-prop" translate="no">url</a></b> : string</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-pagecontext.html#go-method" translate="no">go</a></b>(url <i>url</i>, var <i>argument</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-pagecontext.html#pop-method" translate="no">pop</a></b>()</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-controls-pagecontext.html#push-method" translate="no">push</a></b>(url <i>url</i>, var <i>argument</i>)</li>
+</ul>
+<!-- $$$PageContext-description -->
+<h2 id="details">Detailed Description</h2>
+<p>PageContext provides navigation capabilities to individual pages within a <a href="qml-fluentui-controls-pagerouter.html" translate="no">PageRouter</a>-based navigation system. It is typically available as a context property within routed pages, allowing them to navigate to other pages, return to the previous page, or access the current route URL and arguments.</p>
+<h2 id="usage-example">Usage Example</h2>
+<pre class="qml" translate="no">
+ import QtQuick
+ import FluentUI.Controls
+
+ <span class="type">Rectangle</span> {
+     <span class="type"><a href="qml-fluentui-controls-pagecontext.html" translate="no">PageContext</a></span> {
+         <span class="name">id</span>: <span class="name">pageCtx</span>
+         <span class="name">url</span>: <span class="string">&quot;home&quot;</span>
+         <span class="name">argument</span>: { <span class="name">userId</span>: <span class="number">42</span> }
+     }
+     <span class="type"><a href="qml-fluentui-button.html" translate="no">Button</a></span> {
+         <span class="name">onClicked</span>: <span class="name">pageCtx</span>.<span class="name">go</span>(<span class="string">&quot;settings&quot;</span>)
+     }
+ }
+</pre>
+<!-- @@@PageContext -->
+<h2>Property Documentation</h2>
+<!-- $$$argument -->
+<h3 class="fn qml-member qml-property" translate="no" id="argument-prop"><span class="name">argument</span> : <span class="type">var</span></h3>
+<p>The argument passed to the current page during navigation. This can be any valid QML value.</p>
+<!-- @@@argument -->
+<!-- $$$url -->
+<h3 class="fn qml-member qml-property" translate="no" id="url-prop"><span class="name">url</span> : <span class="type">string</span></h3>
+<p>The URL of the current page route.</p>
+<!-- @@@url -->
+<h2>Method Documentation</h2>
+<!-- $$$go[overload1]$$$gourlvar -->
+<h3 class="fn qml-member qml-method" translate="no" id="go-method"><span class="type">void</span> <span class="name">go</span>(<span class="type">url</span> <i>url</i>, <span class="type">var</span> <i>argument</i>)</h3>
+<p>Navigates to the specified route <i translate="no">url</i> with an optional <i translate="no">argument</i>.</p>
+<!-- @@@go -->
+<!-- $$$pop[overload1]$$$pop -->
+<h3 class="fn qml-member qml-method" translate="no" id="pop-method"><span class="type">void</span> <span class="name">pop</span>()</h3>
+<p>Pops the current page from the navigation stack and returns to the previous page.</p>
+<!-- @@@pop -->
+<!-- $$$push[overload1]$$$pushurlvar -->
+<h3 class="fn qml-member qml-method" translate="no" id="push-method"><span class="type">void</span> <span class="name">push</span>(<span class="type">url</span> <i>url</i>, <span class="type">var</span> <i>argument</i>)</h3>
+<p>Pushes a new page onto the navigation stack with the specified <i translate="no">url</i> and optional <i translate="no">argument</i>.</p>
+<!-- @@@push -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>

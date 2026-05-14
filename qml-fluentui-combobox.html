@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- ComboBox.qdoc -->
+  <meta name="description" content="A styled combo box with Fluent Design dropdown.">
+  <title>ComboBox QML Type | FluentUI Reference Documentation</title>
+<!-- begin headerstyles -->
+  <link rel="stylesheet" type="text/css" href="style/material.light_blue-blue.min.css">
+  <link rel="stylesheet" type="text/css" href="style/base.css">
+  <link rel="stylesheet" type="text/css" href="style/fluentui.css">
+  <link rel="stylesheet" type="text/css" href="style/dark-mode.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!-- end headerstyles -->
+  <script defer type="text/javascript" src="style/material.min.js"></script>
+  <script defer type="text/javascript" src="style/dark-mode.js"></script>
+</head>
+<!-- begin postheader -->
+<body class="mdl-demo mdl-color--grey-100 mdl-color-text--grey-700 mdl-base">
+  <div class="fluentui-layout mdl-layout mdl-js-layout mdl-layout--fixed-header">
+    <header class="mdl-layout__header mdl-layout__header--scroll">
+      <div class="mdl-layout__header-row">
+        <img src="images/favicon.png" alt="Logo" style="height:40px; margin-right:10px;">
+        <span class="mdl-layout-title pointer"               onclick="location.href='/'">FluentUI</span>
+      </div>
+    </header>
+    <div class="fluentui-ribbon mdl-color--primary"></div>
+    <main class="fluentui-main mdl-layout__content">
+      <div class= fluentui-container mdl-grid>
+        <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
+        <div class="fluentui-content mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col pt32">
+          <a name="top"></a>
+          <div class="container">
+            <ul class="navigationbar">
+<!-- end postheader -->
+<li><a href="index.html">FluentUI Reference Documentation</a></li>
+<li><a href="fluentui-qmlmodule.html" translate="no">FluentUI</a></li>
+<li>ComboBox</li>
+<li id="buildversion">FluentUI 1.0</li>
+<!-- begin postpostheader -->
+            </ul>
+<!-- end postpostheader -->
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+<li class="level2"><a href="#usage-example">Usage Example</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">ComboBox QML Type</h1>
+<!-- $$$ComboBox-brief -->
+<p>A styled combo box with Fluent Design dropdown. <a href="#details">More...</a></p>
+<!-- @@@ComboBox -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import FluentUI 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="qml-fluentui-combobox-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="qml-fluentui-combobox.html#accentColor-prop" translate="no">accentColor</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-combobox.html#currentIndex-prop" translate="no">currentIndex</a></b> : int</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-combobox.html#currentText-prop" translate="no">currentText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-combobox.html#editable-prop" translate="no">editable</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-combobox.html#font-prop" translate="no">font</a></b> : font</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-combobox.html#highlighted-prop" translate="no">highlighted</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-combobox.html#model-prop" translate="no">model</a></b> : var</li>
+<li class="fn" translate="no"><b><a href="qml-fluentui-combobox.html#textRole-prop" translate="no">textRole</a></b> : string</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-combobox.html#activated-signal" translate="no">activated</a></b>(int <i>index</i>)</li>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-combobox.html#highlightedIndexChanged-signal" translate="no">highlightedIndexChanged</a></b>(int <i>index</i>)</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no">void <b><a href="qml-fluentui-combobox.html#popup-method" translate="no">popup</a></b>()</li>
+</ul>
+<!-- $$$ComboBox-description -->
+<h2 id="details">Detailed Description</h2>
+<p>ComboBox is a QML component that extends <code translate="no">QtQuick.Controls.ComboBox</code> with Fluent Design theme support. It provides a drop-down list selection control that automatically applies the current theme's colors, typography, and corner radius. The dropdown popup is styled with elevation shadow and animation.</p>
+<h2 id="usage-example">Usage Example</h2>
+<pre class="qml" translate="no">
+ import QtQuick
+ import FluentUI
+
+ <span class="type"><a href="qml-fluentui-combobox.html" translate="no">ComboBox</a></span> {
+     <span class="name">model</span>: [<span class="string">&quot;Option 1&quot;</span>, <span class="string">&quot;Option 2&quot;</span>, <span class="string">&quot;Option 3&quot;</span>]
+     <span class="name">currentIndex</span>: <span class="number">0</span>
+ }
+</pre>
+<p><b>See also </b>QtQuick.Controls.ComboBox.</p>
+<!-- @@@ComboBox -->
+<h2>Property Documentation</h2>
+<!-- $$$accentColor -->
+<h3 class="fn qml-member qml-property" translate="no" id="accentColor-prop"><span class="name">accentColor</span> : <span class="type">var</span></h3>
+<p>The accent color used for the dropdown indicator and selection highlight. When set, this overrides the accent color provided by the parent's <a href="qml-fluentui-impl-fluentui.html" translate="no">FluentUI</a> attached properties.</p>
+<!-- @@@accentColor -->
+<!-- $$$currentIndex -->
+<h3 class="fn qml-member qml-property" translate="no" id="currentIndex-prop"><span class="name">currentIndex</span> : <span class="type">int</span></h3>
+<p>The index of the currently selected item. This property is inherited from <code translate="no">QtQuick.Controls.ComboBox</code>.</p>
+<!-- @@@currentIndex -->
+<!-- $$$currentText -->
+<h3 class="fn qml-member qml-property" translate="no" id="currentText-prop"><span class="name">currentText</span> : <span class="type">string</span></h3>
+<p>The text of the currently selected item. This property is inherited from <code translate="no">QtQuick.Controls.ComboBox</code>.</p>
+<!-- @@@currentText -->
+<!-- $$$editable -->
+<h3 class="fn qml-member qml-property" translate="no" id="editable-prop"><span class="name">editable</span> : <span class="type">bool</span></h3>
+<p>Whether the combo box is editable, allowing the user to type custom text. The default value is <code translate="no">false</code>. This property is inherited from <code translate="no">QtQuick.Controls.ComboBox</code>.</p>
+<!-- @@@editable -->
+<!-- $$$font -->
+<h3 class="fn qml-member qml-property" translate="no" id="font-prop"><span class="name">font</span> : <span class="type">font</span></h3>
+<p>The font used for the combo box text. This property is inherited from <code translate="no">QtQuick.Controls.ComboBox</code>.</p>
+<!-- @@@font -->
+<!-- $$$highlighted -->
+<h3 class="fn qml-member qml-property" translate="no" id="highlighted-prop"><span class="name">highlighted</span> : <span class="type">bool</span></h3>
+<p>Whether the combo box is rendered with highlighted styling, typically indicating it is the primary control in a group. The default value is <code translate="no">false</code>.</p>
+<!-- @@@highlighted -->
+<!-- $$$model -->
+<h3 class="fn qml-member qml-property" translate="no" id="model-prop"><span class="name">model</span> : <span class="type">var</span></h3>
+<p>The model providing the items for the combo box. This property is inherited from <code translate="no">QtQuick.Controls.ComboBox</code>.</p>
+<!-- @@@model -->
+<!-- $$$textRole -->
+<h3 class="fn qml-member qml-property" translate="no" id="textRole-prop"><span class="name">textRole</span> : <span class="type">string</span></h3>
+<p>The model role used to display text for each item. This property is inherited from <code translate="no">QtQuick.Controls.ComboBox</code>.</p>
+<!-- @@@textRole -->
+<h2>Signal Documentation</h2>
+<!-- $$$activated[overload1]$$$activatedint -->
+<h3 class="fn qml-member qml-method" translate="no" id="activated-signal"><span class="type">void</span> <span class="name">activated</span>(<span class="type">int</span> <i>index</i>)</h3>
+<p>Emitted when an item is selected from the popup. The <i translate="no">index</i> parameter indicates the index of the activated item.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onActivated</code>.</p>
+</div><!-- @@@activated -->
+<!-- $$$highlightedIndexChanged[overload1]$$$highlightedIndexChangedint -->
+<h3 class="fn qml-member qml-method" translate="no" id="highlightedIndexChanged-signal"><span class="type">void</span> <span class="name">highlightedIndexChanged</span>(<span class="type">int</span> <i>index</i>)</h3>
+<p>Emitted when the highlighted index changes during keyboard or mouse navigation through the popup items.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onHighlightedIndexChanged</code>.</p>
+</div><!-- @@@highlightedIndexChanged -->
+<h2>Method Documentation</h2>
+<!-- $$$popup[overload1]$$$popup -->
+<h3 class="fn qml-member qml-method" translate="no" id="popup-method"><span class="type">void</span> <span class="name">popup</span>()</h3>
+<p>Opens the combo box dropdown popup programmatically.</p>
+<!-- @@@popup -->
+<!-- begin footer -->
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+<!-- end footer -->
+</body>
+</html>
